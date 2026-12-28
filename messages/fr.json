@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Thất Sơn: The Sacred Seven",
+    "description": "Explorez les sept montagnes d’An Giang sur un relief 3D construit à partir de données d’altitude réelles, avec leur histoire, leurs légendes et des lieux à visiter aux sources vérifiées.",
+    "tagline": "Sept montagnes. Une terre de légende."
+  },
+  "nav": {
+    "home": "Accueil", "explore": "Explorer", "map": "Carte", "culture": "Culture", "gallery": "Galerie", "about": "À propos",
+    "menu": "Ouvrir le menu", "close": "Fermer", "skip": "Aller au contenu principal", "language": "Langue", "toLight": "Passer au thème clair", "toDark": "Passer au thème sombre"
+  },
+  "common": {
+    "metres": "{value} m", "km": "{value} km", "viewDetail": "Voir en détail", "overview": "Vue d’ensemble", "previous": "Précédent", "next": "Suivant",
+    "recorded": "Attesté par les sources", "oral": "Tradition orale", "photoBy": "Photo : {author}, {license}", "sources": "Sources", "loading": "Le relief se dessine",
+    "noWebgl": "Ce navigateur ne prend pas en charge WebGL. La scène 3D est remplacée par un tracé en courbes de niveau."
+  },
+  "hero": {
+    "title": "Thất Sơn", "subtitle": "The Sacred Seven", "line1": "Touchez la légende.", "line2": "Découvrez la beauté infinie des Sept Montagnes d’An Giang.",
+    "start": "Commencer le voyage", "openMap": "Explorer la carte 3D", "scroll": "Faites défiler pour entrer dans la montagne"
+  },
+  "mountains": {
+    "title": "Les sept montagnes", "intro": "Au milieu d’une plaine immobile, sept montagnes se dressent, séparées les unes des autres. Choisissez un nom pour vous y envoler.",
+    "hint": "Cliquez sur une montagne", "elevation": "Altitude", "commune": "Commune"
+  },
+  "map": {
+    "title": "Carte des Sept Montagnes", "intro": "Positions selon les coordonnées réelles. Le relief est exagéré {factor} fois pour rester lisible.",
+    "tour": "Parcourir tout l’itinéraire", "stopTour": "Arrêter le parcours", "zoomIn": "Zoom avant", "zoomOut": "Zoom arrière", "reset": "Réinitialiser la vue",
+    "controls": "Glissez pour pivoter, maintenez Maj pour déplacer, Ctrl et molette pour zoomer", "controlsTouch": "Utilisez deux doigts pour pivoter et zoomer",
+    "disclaimer": "Le trait lumineux relie les sommets à vol d’oiseau. Ce n’est pas une route.", "north": "Nord", "pick": "Choisir une montagne"
+  },
+  "journey": {
+    "title": "Un voyage par sept montagnes", "intro": "Du bec d’Ông Két, au nord, on descend vers Cô Tô avant de revenir par la vallée de Ba Chúc.",
+    "stage": "Étape {n} sur 7", "toNext": "{km} km à vol d’oiseau jusqu’au {name}", "end": "Fin du voyage", "explore": "Explorer le {name}", "places": "À voir", "progress": "Progression du voyage"
+  },
+  "culture": {
+    "title": "Culture et légendes",
+    "intro": "Vietnamiens, Khmers et ermites ont tous laissé leur empreinte dans ces montagnes. Nous distinguons ce que les livres consignent de ce que les gens se racontent.",
+    "khmer": { "title": "Villages khmers au pied des monts", "body": "À Tri Tôn, la pagode Xà Tón est la plus ancienne pagode khmère d’An Giang et celle qui conserve le plus de manuscrits sur feuilles de latanier au Vietnam. Le sanctuaire actuel, commencé en 1896, repose sur quatre rangées de colonnes en bois de fer. Un Naga s’étire le long du faîte." },
+    "khmerOral": { "body": "On raconte que la végétation était jadis si dense que les singes passaient de branche en branche, accrochés les uns aux autres. La pagode en a tiré son nom : xvay, le singe, et ton, s’accrocher." },
+    "faith": { "title": "Montagnes d’ermites", "body": "En 1851, Đoàn Minh Huyên, le Maître bouddha de Tây An, conduit les fidèles du Bửu Sơn Kỳ Hương au pied du Mont du Perroquet pour y défricher la terre. En 1876, Ngô Lợi fonde des villages autour du Mont de l’Éléphant et crée le Tứ Ân Hiếu Nghĩa.", "quote": "Pour suivre le Bouddha, Phú Yên ; pour devenir immortel, les Sept Montagnes.", "quoteBy": "Dicton populaire" },
+    "temples": { "title": "Pagodes dans les nuages", "body": "En 1927, le moine Thích Thiện Quang bâtit un ermitage de bambou et de feuilles au bord du lac Thủy Liêm. Il est devenu la pagode Vạn Linh, à 535 m d’altitude. En face se trouvent la pagode Phật Lớn et une statue de Maitreya, homologuée en 2006 comme la plus grande du Vietnam." },
+    "history": { "title": "Lesquelles sont les sept ?", "body": "Le nom de Thất Sơn figure dans le Đại Nam nhất thống chí, mais les sept montagnes de cet ouvrage ne sont pas celles d’aujourd’hui. Ce site suit la liste de Trần Thanh Phương, publiée en 1984 et largement admise. La région compte en tout 37 montagnes portant un nom." },
+    "legends": { "title": "Ce que l’on raconte", "body": "Toute une nuit, les immortels du Mont Cấm et du Mont Dài portèrent des pierres et les empilèrent. À l’aube, le Mont Cô Tô était né. Sur le Mont de l’Eau, quelqu’un enterra un pilier gravé de caractères chinois pour entraver la veine du dragon. Plus tard, Ngô Lợi le fit déterrer et détruire." },
+    "life": { "title": "Palmiers à sucre et hautes eaux", "body": "Les palmiers à sucre bordent les rizières de Tri Tôn et de Tịnh Biên et donnent une sève douce dont on tire le sucre. Du septième au dixième mois lunaire environ vient la saison des hautes eaux : au pied des montagnes, les champs deviennent une mer." },
+    "festivals": { "title": "La boue sous les sabots", "body": "La course de bœufs de Bảy Núi a lieu pendant la fête de Sene Dolta, entre la fin du huitième mois lunaire et le début du neuvième. Attelées à une herse, les paires de bœufs s’élancent sur une piste inondée de 120 m. En 2016, la course a été inscrite à la liste nationale du patrimoine culturel immatériel." }
+  },
+  "discover": {
+    "title": "Autour des Sept Montagnes", "intro": "Sept haltes entre les montagnes et alentour.", "where": "Lieu", "tip": "Sur place", "noPhoto": "Dessin du relief. Pas encore de photo sous licence adaptée.",
+    "ta-pa": { "name": "Lac Tà Pạ", "text": "Le lac s’est formé après l’arrêt de la carrière du mont Tà Pạ. Son eau, verte et limpide, repose sans une ride entre les parois de roche.", "tip": "La rive est raide et rocheuse, avancez avec prudence." },
+    "tuc-dup": { "name": "Colline de Tức Dụp", "text": "Un amas de rochers sur le versant ouest du Mont Cô Tô. Il renferme un dédale de grottes qui servit de base à la résistance. Son nom khmer signifie que l’eau y coule toute l’année.", "tip": "Venez le matin ou après 15 h pour éviter le soleil le plus dur." },
+    "soai-so": { "name": "Lac Soài So", "text": "Un lac artificiel d’environ 5 ha sur le versant est du Mont Cô Tô, creusé de 1986 à 1994 pour l’irrigation et l’eau domestique.", "tip": "Se combine avec le lac Tà Pạ en une demi-journée." },
+    "van-linh": { "name": "Pagode Vạn Linh", "text": "Une pagode à 535 m d’altitude, sous le piton Bồ Hong et au bord du lac Thủy Liêm. Sa tour de Quan Âm, haute de neuf étages, domine toute la région des montagnes.", "tip": "Accès par la route ou par le téléphérique du Mont Cấm." },
+    "phat-lon": { "name": "Pagode Phật Lớn", "text": "Un monastère de méditation au bord du lac Thủy Liêm, près de la statue de Maitreya. La plupart des sources donnent à la statue 33,6 m de haut, le journal Quốc tế 30 m.", "tip": "Portez une tenue couvrante pour entrer dans le sanctuaire." },
+    "xa-ton": { "name": "Pagode Xà Tón", "text": "La pagode khmère du centre de Tri Tôn, gardienne de textes sacrés écrits sur feuilles de latanier.", "tip": "Le Chol Chnam Thmay, nouvel an khmer, a lieu vers le 13 au 15 avril." },
+    "tra-su": { "name": "Forêt de cajeputiers de Trà Sư", "text": "Une forêt inondée de 845 ha où vivent 70 espèces d’oiseaux, dont le tantale indien. L’aire de paysage protégé a été créée en 2003.", "tip": "La visite se fait en barque à moteur et en barque à rames." }
+  },
+  "gallery": {
+    "title": "Galerie", "intro": "De vraies photos des Sept Montagnes et de leurs environs, toutes sous licence libre.", "all": "Tout", "mountain": "Montagnes", "dusk": "Aube et crépuscule", "temple": "Pagodes et temples", "culture": "Vie quotidienne", "water": "Hautes eaux", "above": "Vu du ciel",
+    "open": "Ouvrir la photo : {caption}", "count": "{current} sur {total}"
+  },
+  "final": {
+    "title1": "Seven Mountains.", "title2": "Countless Stories.", "line1": "Thất Sơn n’est pas seulement une terre.", "line2": "La nature, la culture et la légende s’y confondent.", "cta": "Poursuivre l’exploration"
+  },
+  "footer": {
+    "about": "Thất Sơn est un récit numérique consacré aux Sept Montagnes d’An Giang. Ce n’est pas le site officiel d’un office de tourisme.", "credits": "Sources et licences", "data": "Relief : Terrain Tiles. Carte : © OpenStreetMap contributors.", "updated": "Noms administratifs selon la résolution 1654/NQ-UBTVQH15, en vigueur depuis 2025."
+  },
+  "detail": {
+    "back": "Retour aux sept montagnes", "hanViet": "Nom sino-vietnamien", "english": "Nom anglais", "location": "Situation", "coordinates": "Coordonnées du sommet", "terrain": "Relief", "history": "Histoire", "legend": "Légende", "highlights": "À voir", "visit": "Pour votre visite", "contour": "Courbes de niveau tracées à partir des données d’altitude", "next": "Montagne suivante", "elevationSources": "Les sources divergent sur l’altitude"
+  },
+  "credits": {
+    "title": "Sources et licences", "intro": "Chaque chiffre de ce site renvoie à une source publique. Quand les sources divergent, nous donnons les deux versions.",
+    "dataTitle": "Données et documents", "photosTitle": "Photos", "photosNote": "Photos issues de Wikimedia Commons, réduites pour l’affichage sur le web.", "modelTitle": "À propos du modèle 3D",
+    "modelNote": "Le relief est construit à partir de données radar d’une résolution d’environ 30 m, avec des hauteurs exagérées 2,2 fois. Trop petit pour cette résolution, le Mont de l’Eau a été reconstitué d’après sa hauteur publiée de 54 m et son périmètre de 1 070 m. Les arbres, les nuages et la lumière sont illustratifs."
+  },
+  "notFound": { "title": "Ce chemin n’est pas sur la carte", "body": "La page que vous cherchez n’existe pas ou a changé d’adresse.", "cta": "Retour à l’accueil" },
+  "m": {
+    "cam": {
+      "name": "Mont Cấm", "epithet": "Le toit de la plaine", "commune": "Commune de Núi Cấm",
+      "summary": "La plus haute montagne du delta du Mékong. Près du sommet, un lac, des pagodes et une communauté qui vit toute l’année dans les nuages.",
+      "location": "Commune de Núi Cấm, province d’An Giang. À environ 37 km de Châu Đốc et 90 km de Long Xuyên par la route.",
+      "terrain": "Un massif escarpé de 28,6 km de périmètre, avec cinq pitons principaux que les habitants appellent vồ. Bồ Hong est le plus haut, suivi de Đầu, Bà, Thiên Tuế et Ông Bướm.",
+      "history": "Le nom de Cấm Sơn apparaît dans le Đại Nam nhất thống chí. Avant cela, le Gia Định thành thông chí de Trịnh Hoài Đức appelait cette montagne Đoài Tốn. En 1927, le moine Thích Thiện Quang bâtit un ermitage de bambou et de feuilles, à l’origine de la pagode Vạn Linh.",
+      "legend": "Cấm signifie interdit, et les explications ne manquent pas. Selon un récit, le Maître bouddha de Tây An défendit à ses fidèles de bâtir sur la montagne, afin de préserver ce lieu sacré. Selon un autre, Nguyễn Ánh s’y cacha, et ses proches firent courir le bruit que des bêtes féroces y rôdaient pour en éloigner les habitants.",
+      "elevationNote": "705 m selon Wikipédia et OpenStreetMap. Certains articles de presse indiquent 710 m ou 716 m.",
+      "visit": "Une route bétonnée monte sur la montagne et un téléphérique fonctionne depuis février 2015. Vérifiez les horaires et les tarifs auprès du site touristique avant de partir.",
+      "h1": "Pagode Vạn Linh", "h2": "Statue du bouddha Maitreya", "h3": "Lac Thủy Liêm"
+    },
+    "dai-nam-gieng": {
+      "name": "Mont des Cinq Puits", "epithet": "Cinq creux sur le dos de la montagne", "commune": "Quartiers de Thới Sơn et de Tịnh Biên, commune d’An Cư",
+      "summary": "On l’appelle aussi le Petit Mont Dài. Cinq creux profonds comme des puits s’y cachent parmi les vergers.",
+      "location": "En majeure partie dans le quartier de Thới Sơn. Les versants ouest et est relèvent du quartier de Tịnh Biên et de la commune d’An Cư, province d’An Giang.",
+      "terrain": "Avec 265 m d’altitude et 8 751 m de périmètre, c’est la quatrième des Sept Montagnes par la hauteur. Le granit clair affleure entre les manguiers, les pamplemoussiers, les durians et les pitayas.",
+      "history": "La montagne figure dans la liste des sept publiée par Trần Thanh Phương en 1984. Les listes plus anciennes ne la mentionnent pas. Nous n’avons pas trouvé de document consacré à son histoire.",
+      "legend": "Le nom décrit fidèlement le relief : cinq creux comme cinq bouches de puits. Nous n’avons trouvé aucune légende dont la source soit claire. Nous préférons laisser cette partie vide plutôt que d’inventer.",
+      "elevationNote": "265 m selon Wikipédia et OpenStreetMap.",
+      "visit": "Le terrain est difficile et les services sont rares. Demandez votre chemin aux habitants, au pied de la montagne, et partez avec quelqu’un qui connaît les lieux.",
+      "h1": "Les cinq creux", "h2": "Les vergers", "h3": "La vue sur le Mont du Perroquet"
+    },
+    "co-to": {
+      "name": "Mont Cô Tô", "epithet": "Un phénix au milieu des champs", "commune": "Communes de Tri Tôn, d’Ô Lâm et de Cô Tô",
+      "summary": "La deuxième plus haute montagne de Thất Sơn. Sous ses rochers, les grottes forment comme une ruche.",
+      "location": "Le sommet se trouve dans la commune de Tri Tôn. Le versant ouest, avec la colline de Tức Dụp, relève de la commune d’Ô Lâm, province d’An Giang.",
+      "terrain": "La montagne mesure 5,8 km de long et 3,7 km de large. D’énormes rochers empilés y ménagent des failles, des grottes et des passages souterrains.",
+      "history": "Les grottes de la colline de Tức Dụp ont servi de base à la résistance, avec une salle pouvant accueillir environ 150 personnes. La presse de l’époque l’appelait la colline aux deux millions de dollars, d’après la valeur des bombes et munitions déversées sur elle.",
+      "legend": "Selon un récit, les immortels du Mont Cấm et du Mont Dài empilèrent des pierres toute la nuit, et au lever du jour une montagne était née. Selon un autre, elle vient d’un jeu de fées qui se lançaient des pierres. L’explication la plus terre à terre : elle ressemble à un bol renversé, tô en vietnamien.",
+      "elevationNote": "614 m selon Wikipédia et OpenStreetMap.",
+      "visit": "La montée reste difficile. Partez avec une personne expérimentée et évitez les jours de mauvais temps.",
+      "h1": "Colline de Tức Dụp", "h2": "Lac Soài So", "h3": "Điện Chuông, où la pierre sonne comme une cloche"
+    },
+    "dai": {
+      "name": "Mont Dài", "epithet": "Le dragon couché", "commune": "Communes d’Ô Lâm, de Ba Chúc et de Tri Tôn",
+      "summary": "La plus longue des sept montagnes, étirée sur environ 8 km comme un dragon couché.",
+      "location": "Elle s’étend sur les trois communes d’Ô Lâm, de Ba Chúc et de Tri Tôn, province d’An Giang.",
+      "terrain": "Des pentes de plus de 25 degrés, surtout de roche dure. La forêt abrite encore des diptérocarpes, des bois de fer, des canneliers et des gõ mật. Plus bas viennent les vergers et les cultures de pente.",
+      "history": "De 1962 à 1967, Ô Tà Sóc fut la base du comité provincial du Parti d’An Giang. Le lieu a été classé site historique national le 28 décembre 2001.",
+      "legend": "Ngọa Long signifie dragon couché, d’après la silhouette de la montagne. Son ancien nom est Ốc Nhẫm. Nous n’avons pas trouvé de légende mieux sourcée à propos de ce nom.",
+      "elevationNote": "554 m selon OpenStreetMap, ce qui concorde avec les données radar. Wikipédia en vietnamien indique 580 m.",
+      "visit": "Le principal lieu de visite est le site historique d’Ô Tà Sóc, à environ 11 km du centre de Tri Tôn.",
+      "h1": "Base d’Ô Tà Sóc", "h2": "Colline de Ma Thiên Lãnh", "h3": "Lac d’Ô Tà Sóc"
+    },
+    "tuong": {
+      "name": "Mont de l’Éléphant", "epithet": "L’éléphant au bord de la vallée", "commune": "Commune de Ba Chúc",
+      "summary": "Une montagne basse à la silhouette d’éléphant, au bord de la vallée de Ba Chúc et des pagodes du Tứ Ân Hiếu Nghĩa.",
+      "location": "Commune de Ba Chúc, province d’An Giang, près du canal Vĩnh Tế et de la frontière cambodgienne.",
+      "terrain": "La montagne s’élève à 145 m, pour 3 825 m de périmètre, et compte de nombreuses petites grottes. De loin, sa crête rappelle le dos d’un éléphant.",
+      "history": "Selon la monographie Địa chí An Giang, Ngô Lợi amena ses fidèles ici pour y fonder des villages en 1876. En avril 1978, les troupes de Pol Pot envahirent Ba Chúc et tuèrent 3 157 habitants, dont beaucoup s’étaient réfugiés dans les grottes de la montagne. L’ossuaire de Ba Chúc est dédié à leur mémoire.",
+      "legend": "Le nom vient de la silhouette d’éléphant. L’écrivain Sơn Nam a recueilli un ancien chant populaire sur Ba Chúc, avec son sanctuaire devant et sa pagode derrière, où les marchands de la campagne se frôlaient l’épaule.",
+      "elevationNote": "145 m selon Wikipédia et OpenStreetMap.",
+      "visit": "La pagode Tam Bửu, la pagode Phi Lai et l’ossuaire sont proches les uns des autres, au pied de la montagne. C’est un lieu de mémoire : merci de garder le silence.",
+      "h1": "Pagode Tam Bửu", "h2": "Pagode Phi Lai", "h3": "Ossuaire de Ba Chúc"
+    },
+    "ket": {
+      "name": "Mont du Perroquet", "epithet": "Un rocher en tête d’oiseau", "commune": "Quartier de Thới Sơn",
+      "summary": "Près du sommet, un énorme rocher s’avance comme une tête de perroquet. Les pèlerins appellent la montagne Ông Két, le Seigneur Perroquet.",
+      "location": "Quartier de Thới Sơn, province d’An Giang, à l’est de l’ancien bourg de Nhà Bàng.",
+      "terrain": "Une masse arrondie de plus de 1,1 km de côté. Un escalier d’environ 600 m, bordé de garde-corps, mène au sommet.",
+      "history": "En 1851, Đoàn Minh Huyên et ses disciples vinrent défricher le pied de la montagne et fondèrent les villages de Hưng Thới et de Xuân Sơn, devenus plus tard Thới Sơn. La maison communale et la pagode de Thới Sơn sont liées à ce temps des pionniers.",
+      "legend": "Le chemin passe par la Cour des Fées, le Puits des Fées et plusieurs sanctuaires liés aux récits populaires. On dit que le vénérable Cử Đa mena une vie d’ascète dans une grotte de la montagne.",
+      "elevationNote": "266 m selon OpenStreetMap, valeur proche des données radar. Wikipédia en vietnamien indique 225 m.",
+      "visit": "Montez les marches tôt le matin, il y fait plus frais. Au pied de la montagne se trouvent la maison communale et la pagode de Thới Sơn, ainsi que la pagode Phước Điền.",
+      "h1": "Le bec d’Ông Két", "h2": "Maison communale de Thới Sơn", "h3": "Pagode Phước Điền"
+    },
+    "nuoc": {
+      "name": "Mont de l’Eau", "epithet": "Petite île de la saison des crues", "commune": "Commune de Ba Chúc",
+      "summary": "La plus petite montagne de Thất Sơn. Avant la construction des digues, les hautes eaux en faisaient une île.",
+      "location": "Commune de Ba Chúc, province d’An Giang, au milieu des champs, à environ 600 m du Mont de l’Éléphant.",
+      "terrain": "Haute de 54 m pour 1 070 m de périmètre, elle ressemble à une grande rocaille de jardin, avec quelques vieux arbres et de petites grottes.",
+      "history": "Au pied de la montagne, la pagode Linh Bửu fut construite à l’initiative de Ngô Lợi en 1884, année Giáp Thân.",
+      "legend": "On raconte qu’un pilier de pierre gravé de caractères chinois fut jadis enterré au sommet par un inconnu pour entraver la veine du dragon. Ngô Lợi le fit déterrer et détruire.",
+      "elevationNote": "54 m selon Wikipédia. La montagne est trop petite pour apparaître correctement dans des données radar à 30 m.",
+      "visit": "Se combine facilement avec le Mont de l’Éléphant et les pagodes de Ba Chúc en une demi-journée.",
+      "h1": "Pagode Linh Bửu", "h2": "Les champs aux hautes eaux", "h3": "Le chemin vers le Mont de l’Éléphant"
+    }
+  },
+  "photos": {
+    "ket-rock": "Le bec d’Ông Két sur le Mont du Perroquet", "maitreya": "Statue de Maitreya sur le Mont Cấm", "van-linh": "Pagode Vạn Linh sur le Mont Cấm", "van-linh-tower": "Tour de la pagode Vạn Linh", "phat-lon": "Cour arrière de la pagode Phật Lớn",
+    "ta-pa-lake": "Lac de carrière de Tà Pạ, Tri Tôn", "ta-pa-view": "Vue depuis la colline de Tà Pạ", "palms-sunset": "Palmiers à sucre derrière la pagode Sđach Toth", "ox-race": "Course de bœufs de Bảy Núi", "xa-ton": "Sanctuaire de la pagode Xà Tón", "xa-ton-stupas": "Stupas funéraires de la pagode Xà Tón", "xa-ton-pond": "Bassin de lotus devant la pagode Xà Tón",
+    "buddhas": "Statues du Bouddha dans le sanctuaire de la pagode Xà Tón", "tam-buu": "Pagode Tam Bửu, Ba Chúc", "phi-lai": "Pagode Phi Lai, Ba Chúc", "ta-miet": "Pagode Tà Miệt, Lương Phi", "poles": "Pagode Poles, Cô Tô", "palm-fruit": "Ouverture d’un fruit de palmier à sucre", "palm-fields": "Rizières et palmiers à sucre près de la frontière",
+    "tra-su": "La forêt de Trà Sư vue du ciel", "flood-canal": "Canal entre les cajeputiers aux hautes eaux", "flood-storm": "Barque sous un ciel d’orage", "paddy-stream": "Un fossé à travers la rizière", "flood-dusk": "Champs inondés au crépuscule", "buffalo": "Retour des buffles en fin de journée", "dusk-field": "Coucher de soleil sur les champs",
+    "flood-trees": "Reflets d’arbres sur les champs inondés", "flood-gold": "Dernière lumière à la saison des hautes eaux", "flood-mountain": "Montagne lointaine derrière les champs inondés", "nam-can": "Pagode Năm Căn Cổ Tự au pied du mont Trà Sư", "tuc-dup": "Scène reconstituée dans la grotte de Tức Dụp"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Thất Sơn: The Sacred Seven",
+    "description": "Entdecken Sie die sieben Berge von An Giang in einem 3D-Gelände aus echten Höhendaten, mit Geschichte, Legenden und Reisezielen aus geprüften Quellen.",
+    "tagline": "Sieben Berge. Ein legendäres Land."
+  },
+  "nav": {
+    "home": "Startseite", "explore": "Entdecken", "map": "Karte", "culture": "Kultur", "gallery": "Galerie", "about": "Über uns",
+    "menu": "Menü öffnen", "close": "Schließen", "skip": "Zum Hauptinhalt", "language": "Sprache", "toLight": "Zum hellen Design wechseln", "toDark": "Zum dunklen Design wechseln"
+  },
+  "common": {
+    "metres": "{value} m", "km": "{value} km", "viewDetail": "Details ansehen", "overview": "Zur Übersicht", "previous": "Zurück", "next": "Weiter",
+    "recorded": "Schriftlich belegt", "oral": "Mündlich überliefert", "photoBy": "Foto: {author}, {license}", "sources": "Quellen", "loading": "Das Gelände entsteht",
+    "noWebgl": "Dieser Browser unterstützt kein WebGL. Statt der 3D-Szene sehen Sie eine Zeichnung aus Höhenlinien."
+  },
+  "hero": {
+    "title": "Thất Sơn", "subtitle": "The Sacred Seven", "line1": "Berühren Sie die Legende.", "line2": "Entdecken Sie die unendliche Schönheit der Sieben Berge von An Giang.",
+    "start": "Reise beginnen", "openMap": "3D-Karte erkunden", "scroll": "Scrollen Sie in die Berge"
+  },
+  "mountains": {
+    "title": "Die sieben Berge", "intro": "Aus der stillen, flachen Ebene ragen sieben Berge, jeder für sich. Wählen Sie einen Namen und fliegen Sie hin.",
+    "hint": "Klicken Sie auf einen Berg", "elevation": "Höhe", "commune": "Gemeinde"
+  },
+  "map": {
+    "title": "Karte der Sieben Berge", "intro": "Die Lage folgt den echten Koordinaten. Die Höhen sind zur besseren Lesbarkeit {factor}-fach überhöht.",
+    "tour": "Die ganze Reise erleben", "stopTour": "Reise anhalten", "zoomIn": "Vergrößern", "zoomOut": "Verkleinern", "reset": "Ansicht zurücksetzen",
+    "controls": "Ziehen zum Drehen, Umschalttaste halten zum Verschieben, Strg und Scrollen zum Zoomen", "controlsTouch": "Mit zwei Fingern drehen und zoomen",
+    "disclaimer": "Die Lichtlinie verbindet die Gipfel in Luftlinie. Sie ist keine Straße.", "north": "Norden", "pick": "Berg wählen"
+  },
+  "journey": {
+    "title": "Eine Reise über sieben Berge", "intro": "Vom Schnabel des Ông Két im Norden hinab nach Cô Tô und zurück ins Tal von Ba Chúc.",
+    "stage": "Etappe {n} von 7", "toNext": "{km} km Luftlinie bis zum {name}", "end": "Ende der Reise", "explore": "{name} entdecken", "places": "Sehenswert", "progress": "Fortschritt der Reise"
+  },
+  "culture": {
+    "title": "Kultur und Legenden",
+    "intro": "Vietnamesen, Khmer und Einsiedler haben in diesen Bergen ihre Spuren hinterlassen. Wir trennen, was die Bücher festhalten, von dem, was die Menschen einander erzählen.",
+    "khmer": { "title": "Khmer-Dörfer am Fuß der Berge", "body": "Die Pagode Xà Tón in Tri Tôn ist die älteste Khmer-Pagode in An Giang und bewahrt mehr Palmblatthandschriften als jede andere in Vietnam. Der Bau der heutigen Haupthalle begann 1896. Vier Säulenreihen aus Eisenholz tragen sie, und auf dem Dachfirst liegt eine Naga." },
+    "khmerOral": { "body": "Man erzählt, die Gegend sei einst so dicht bewachsen gewesen, dass sich die Affen aneinandergeklammert durch die Äste schwangen. Daher habe die Pagode ihren Namen: xvay heißt Affe, ton heißt sich anklammern." },
+    "faith": { "title": "Berge der Einsiedler", "body": "1851 führte Đoàn Minh Huyên, der Buddha-Meister von Tây An, Anhänger der Bửu Sơn Kỳ Hương an den Fuß des Papageienbergs, um dort Land urbar zu machen. 1876 gründete Ngô Lợi Dörfer rund um den Elefantenberg und stiftete die Glaubensgemeinschaft Tứ Ân Hiếu Nghĩa.", "quote": "Wer Buddhas Weg sucht, geht nach Phú Yên, wer unsterblich werden will, in die Sieben Berge.", "quoteBy": "Volksmund" },
+    "temples": { "title": "Pagoden über den Wolken", "body": "1927 errichtete der Mönch Thích Thiện Quang am See Thủy Liêm eine Klause aus Bambus und Blättern. Aus ihr wurde die Pagode Vạn Linh auf 535 m Höhe. Gegenüber stehen die Pagode Phật Lớn und eine Maitreya-Statue, die 2006 als größte Vietnams anerkannt wurde." },
+    "history": { "title": "Welche sieben?", "body": "Der Name Thất Sơn steht im Đại Nam nhất thống chí, doch die sieben Berge dieses Werks sind nicht dieselben wie heute. Diese Website folgt der Liste von Trần Thanh Phương, die 1984 erschien und breite Zustimmung fand. Insgesamt gibt es in der Region 37 benannte Berge." },
+    "legends": { "title": "Was man sich erzählt", "body": "Eine ganze Nacht lang trugen Unsterbliche vom Berg Cấm und vom Berg Dài Steine herbei und schichteten sie auf. Als der Morgen kam, stand dort der Berg Cô Tô. Auf dem Wasserberg vergrub jemand eine Steinsäule mit chinesischen Schriftzeichen, um die Drachenader zu bannen. Später ließ Ngô Lợi sie ausgraben und zerstören." },
+    "life": { "title": "Zuckerpalmen und Hochwasser", "body": "Zuckerpalmen säumen die Reisfelder von Tri Tôn und Tịnh Biên. Aus ihrem süßen Saft wird Zucker gekocht. Etwa vom siebten bis zum zehnten Mondmonat steigt das Wasser, und die Felder am Fuß der Berge werden zum Meer." },
+    "festivals": { "title": "Schlamm unter den Hufen", "body": "Das Ochsenrennen von Bảy Núi findet zum Fest Sene Dolta statt, Ende des achten und Anfang des neunten Mondmonats. Paarweise ziehen die Ochsen eine Egge über die 120 m lange, überflutete Bahn. 2016 wurde das Rennen in die nationale Liste des immateriellen Kulturerbes aufgenommen." }
+  },
+  "discover": {
+    "title": "Rund um die Sieben Berge", "intro": "Sieben Stationen zwischen den Bergen und um sie herum.", "where": "Lage", "tip": "Vor Ort", "noPhoto": "Geländezeichnung. Noch kein Foto mit passender Lizenz.",
+    "ta-pa": { "name": "See Tà Pạ", "text": "Der See entstand, als der Steinabbau am Berg Tà Pạ endete. Grün, klar und still liegt das Wasser zwischen den Felswänden.", "tip": "Das Ufer ist steil und felsig. Bitte gehen Sie vorsichtig." },
+    "tuc-dup": { "name": "Hügel Tức Dụp", "text": "Ein Felsmassiv an der Westflanke des Berges Cô Tô. In seinem Inneren liegt ein Labyrinth aus Höhlen, das dem Widerstand als Stützpunkt diente. Der Khmer-Name bedeutet, dass hier das ganze Jahr Wasser fließt.", "tip": "Kommen Sie am Morgen oder nach 15 Uhr, um die stärkste Sonne zu meiden." },
+    "soai-so": { "name": "See Soài So", "text": "Ein künstlicher See von rund 5 ha an der Ostflanke des Berges Cô Tô, von 1986 bis 1994 für Bewässerung und Brauchwasser ausgehoben.", "tip": "Lässt sich an einem halben Tag mit dem See Tà Pạ verbinden." },
+    "van-linh": { "name": "Pagode Vạn Linh", "text": "Die Pagode liegt auf 535 m Höhe unterhalb der Kuppe Bồ Hong am See Thủy Liêm. Ihr neunstöckiger Quan-Âm-Turm blickt weit über die Berge.", "tip": "Erreichbar über die Straße oder mit der Seilbahn am Berg Cấm." },
+    "phat-lon": { "name": "Pagode Phật Lớn", "text": "Ein Meditationskloster am See Thủy Liêm, gleich neben der Maitreya-Statue. Die meisten Quellen geben die Höhe der Statue mit 33,6 m an, die Zeitung Quốc tế mit 30 m.", "tip": "Bitte tragen Sie in der Haupthalle bedeckende Kleidung." },
+    "xa-ton": { "name": "Pagode Xà Tón", "text": "Die Khmer-Pagode im Zentrum von Tri Tôn bewahrt heilige Schriften auf Palmblättern.", "tip": "Das Neujahrsfest Chol Chnam Thmay fällt etwa auf den 13. bis 15. April." },
+    "tra-su": { "name": "Kajeputwald Trà Sư", "text": "Ein überfluteter Wald von 845 ha mit 70 Vogelarten, darunter der Buntstorch. Das Landschaftsschutzgebiet besteht seit 2003.", "tip": "Besichtigung mit Motorboot und Ruderkahn." }
+  },
+  "gallery": {
+    "title": "Galerie", "intro": "Echte Aufnahmen aus den Sieben Bergen und ihrer Umgebung, alle unter freier Lizenz.", "all": "Alle", "mountain": "Berge", "dusk": "Morgen und Abend", "temple": "Tempel und Pagoden", "culture": "Alltag", "water": "Hochwasserzeit", "above": "Von oben",
+    "open": "Foto öffnen: {caption}", "count": "{current} von {total}"
+  },
+  "final": {
+    "title1": "Seven Mountains.", "title2": "Countless Stories.", "line1": "Thất Sơn ist mehr als ein Landstrich.", "line2": "Hier werden Natur, Kultur und Legende eins.", "cta": "Weiter entdecken"
+  },
+  "footer": {
+    "about": "Thất Sơn ist eine digitale Erzählung über die Sieben Berge von An Giang. Dies ist keine offizielle Website einer Tourismusbehörde.", "credits": "Quellen und Lizenzen", "data": "Gelände: Terrain Tiles. Karte: © OpenStreetMap contributors.", "updated": "Ortsnamen gemäß Resolution 1654/NQ-UBTVQH15, in Kraft seit 2025."
+  },
+  "detail": {
+    "back": "Zu den sieben Bergen", "hanViet": "Sinovietnamesischer Name", "english": "Englischer Name", "location": "Lage", "coordinates": "Koordinaten des Gipfels", "terrain": "Gelände", "history": "Geschichte", "legend": "Legende", "highlights": "Sehenswertes", "visit": "Für Ihren Besuch", "contour": "Höhenlinien aus echten Höhendaten", "next": "Nächster Berg", "elevationSources": "Die Quellen nennen verschiedene Höhen"
+  },
+  "credits": {
+    "title": "Quellen und Lizenzen", "intro": "Jede Zahl auf dieser Website geht auf eine öffentliche Quelle zurück. Weichen Quellen voneinander ab, nennen wir beide Angaben.",
+    "dataTitle": "Daten und Dokumente", "photosTitle": "Fotos", "photosNote": "Fotos von Wikimedia Commons, für die Anzeige im Web verkleinert.", "modelTitle": "Zum 3D-Modell",
+    "modelNote": "Das Gelände beruht auf Radardaten mit rund 30 m Auflösung, die Höhen sind 2,2-fach überhöht. Der Wasserberg ist für diese Auflösung zu klein und wurde nach den veröffentlichten Maßen nachgebildet: 54 m Höhe und 1.070 m Umfang. Bäume, Wolken und Licht dienen der Illustration."
+  },
+  "notFound": { "title": "Dieser Weg steht auf keiner Karte", "body": "Die gesuchte Seite existiert nicht oder hat eine neue Adresse.", "cta": "Zur Startseite" },
+  "m": {
+    "cam": {
+      "name": "Berg Cấm", "epithet": "Das Dach der Ebene", "commune": "Gemeinde Núi Cấm",
+      "summary": "Der höchste Berg im Mekongdelta. Nahe dem Gipfel liegen ein See, Pagoden und eine Gemeinschaft, die das ganze Jahr in den Wolken lebt.",
+      "location": "Gemeinde Núi Cấm, Provinz An Giang. Auf der Straße etwa 37 km von Châu Đốc und etwa 90 km von Long Xuyên entfernt.",
+      "terrain": "Ein steiles Massiv mit 28,6 km Umfang und fünf Hauptkuppen, die hier vồ heißen. Die höchste ist Bồ Hong, es folgen Đầu, Bà, Thiên Tuế und Ông Bướm.",
+      "history": "Der Name Cấm Sơn erscheint im Đại Nam nhất thống chí. Zuvor nannte Trịnh Hoài Đức den Berg in seinem Gia Định thành thông chí Đoài Tốn. 1927 errichtete der Mönch Thích Thiện Quang eine Klause aus Bambus und Blättern, aus der die Pagode Vạn Linh hervorging.",
+      "legend": "Cấm bedeutet verboten, und dafür gibt es mehrere Erklärungen. Eine erzählt, der Buddha-Meister von Tây An habe seinen Anhängern verboten, auf dem Berg Häuser zu bauen, damit der Ort heilig bleibe. Nach einer anderen hielt sich Nguyễn Ánh hier versteckt, und seine Vertrauten streuten Gerüchte über wilde Tiere, um die Menschen fernzuhalten.",
+      "elevationNote": "705 m laut Wikipedia und OpenStreetMap. Einige Presseartikel nennen 710 m oder 716 m.",
+      "visit": "Eine Betonstraße führt auf den Berg, seit Februar 2015 fährt auch eine Seilbahn. Erfragen Sie Fahrzeiten und Preise vorab beim Betreiber.",
+      "h1": "Pagode Vạn Linh", "h2": "Statue des Buddha Maitreya", "h3": "See Thủy Liêm"
+    },
+    "dai-nam-gieng": {
+      "name": "Fünf-Brunnen-Berg", "epithet": "Fünf Mulden auf dem Bergrücken", "commune": "Stadtteile Thới Sơn und Tịnh Biên, Gemeinde An Cư",
+      "summary": "Er heißt auch Kleiner Berg Dài. Zwischen den Obstgärten liegen fünf Mulden, tief wie Brunnen.",
+      "location": "Größtenteils im Stadtteil Thới Sơn. Die West- und die Ostflanke gehören zum Stadtteil Tịnh Biên und zur Gemeinde An Cư, Provinz An Giang.",
+      "terrain": "Mit 265 m Höhe und 8.751 m Umfang ist er der vierthöchste der Sieben Berge. Heller Granit tritt zwischen Mango-, Pomelo-, Durian- und Drachenfruchtgärten hervor.",
+      "history": "Der Berg steht auf der Liste der sieben, die Trần Thanh Phương 1984 veröffentlichte. Ältere Listen führen ihn nicht. Eigene Dokumente zur Geschichte des Berges haben wir bisher nicht gefunden.",
+      "legend": "Der Name beschreibt genau die Form: fünf Mulden wie fünf Brunnenöffnungen. Eine Legende mit klarer Quelle haben wir nicht gefunden. Deshalb lassen wir diesen Teil lieber leer, als etwas hinzuzudichten.",
+      "elevationNote": "265 m laut Wikipedia und OpenStreetMap.",
+      "visit": "Das Gelände ist unwegsam, und es gibt kaum Angebote für Besucher. Fragen Sie am Fuß des Berges nach dem Weg und gehen Sie mit jemandem, der sich auskennt.",
+      "h1": "Die fünf Mulden", "h2": "Obstgärten", "h3": "Blick zum Papageienberg"
+    },
+    "co-to": {
+      "name": "Berg Cô Tô", "epithet": "Ein Phönix inmitten der Felder", "commune": "Gemeinden Tri Tôn, Ô Lâm und Cô Tô",
+      "summary": "Der zweithöchste Berg von Thất Sơn. Unter seinen Felsblöcken liegen Höhlen wie Waben in einem Bienenstock.",
+      "location": "Der Gipfel liegt in der Gemeinde Tri Tôn. Die Westflanke mit dem Hügel Tức Dụp gehört zur Gemeinde Ô Lâm, Provinz An Giang.",
+      "terrain": "Der Berg ist 5,8 km lang und 3,7 km breit. Mächtige Felsblöcke liegen übereinander und bilden Spalten, Höhlen und verborgene Gänge.",
+      "history": "Die Höhlen im Hügel Tức Dụp dienten dem Widerstand als Stützpunkt, mit einem Saal für etwa 150 Menschen. Die Presse jener Zeit sprach vom Zwei-Millionen-Dollar-Hügel, nach dem Wert der Bomben und Munition, die auf ihn niedergingen.",
+      "legend": "Eine Geschichte erzählt, Unsterbliche vom Berg Cấm und vom Berg Dài hätten die ganze Nacht Steine aufgeschichtet, bis im Morgengrauen ein Berg dastand. Nach einer anderen entstand er, als Feen zum Spiel mit Steinen warfen. Die nüchterne Erklärung: Der Berg sieht aus wie eine umgestülpte Schale, auf Vietnamesisch tô.",
+      "elevationNote": "614 m laut Wikipedia und OpenStreetMap.",
+      "visit": "Der Aufstieg ist noch immer unwegsam. Gehen Sie mit einer erfahrenen Begleitung und meiden Sie Tage mit schlechtem Wetter.",
+      "h1": "Hügel Tức Dụp", "h2": "See Soài So", "h3": "Điện Chuông, wo der Fels wie eine Glocke klingt"
+    },
+    "dai": {
+      "name": "Berg Dài", "epithet": "Der liegende Drache", "commune": "Gemeinden Ô Lâm, Ba Chúc und Tri Tôn",
+      "summary": "Der längste der sieben Berge. Er erstreckt sich über rund 8 km wie ein liegender Drache.",
+      "location": "Er liegt auf dem Gebiet der drei Gemeinden Ô Lâm, Ba Chúc und Tri Tôn, Provinz An Giang.",
+      "terrain": "Die Hänge sind über 25 Grad steil und bestehen meist aus hartem Fels. Im Wald wachsen noch Flügelfruchtbäume, Eisenholz, Zimt und gõ mật. Darunter liegen Obstgärten und Hangfelder.",
+      "history": "Von 1962 bis 1967 war Ô Tà Sóc der Stützpunkt des Provinzkomitees der Partei in An Giang. Am 28. Dezember 2001 wurde der Ort als nationale historische Stätte eingestuft.",
+      "legend": "Ngọa Long bedeutet liegender Drache, nach der Gestalt des Berges. Ein älterer Name ist Ốc Nhẫm. Eine besser belegte Legende zu diesem Namen haben wir bisher nicht gefunden.",
+      "elevationNote": "554 m laut OpenStreetMap, passend zu den Radardaten. Die vietnamesische Wikipedia nennt 580 m.",
+      "visit": "Das wichtigste Ziel ist die historische Stätte Ô Tà Sóc, etwa 11 km vom Zentrum von Tri Tôn entfernt.",
+      "h1": "Stützpunkt Ô Tà Sóc", "h2": "Hügel Ma Thiên Lãnh", "h3": "See Ô Tà Sóc"
+    },
+    "tuong": {
+      "name": "Elefantenberg", "epithet": "Der Elefant am Tal", "commune": "Gemeinde Ba Chúc",
+      "summary": "Ein niedriger Berg in Gestalt eines Elefanten, am Rand des Tals von Ba Chúc mit den Pagoden der Tứ Ân Hiếu Nghĩa.",
+      "location": "Gemeinde Ba Chúc, Provinz An Giang, nahe dem Kanal Vĩnh Tế und der Grenze zu Kambodscha.",
+      "terrain": "Der Berg ist 145 m hoch, misst 3.825 m im Umfang und hat viele kleine Höhlen. Aus der Ferne gleicht sein Kamm dem Rücken eines Elefanten.",
+      "history": "Laut der Landeskunde Địa chí An Giang kam Ngô Lợi 1876 mit seinen Anhängern hierher und gründete Dörfer. Im April 1978 drangen Truppen Pol Pots in Ba Chúc ein und ermordeten 3.157 Bewohner, von denen viele in den Höhlen des Berges Zuflucht gesucht hatten. Das Beinhaus von Ba Chúc ist ihrem Gedenken gewidmet.",
+      "legend": "Der Name kommt von der Elefantengestalt. Der Schriftsteller Sơn Nam hielt einen alten Volksvers über Ba Chúc fest, mit dem Schrein vorn und der Pagode dahinter, wo sich die Händler vom Land Schulter an Schulter drängten.",
+      "elevationNote": "145 m laut Wikipedia und OpenStreetMap.",
+      "visit": "Die Pagoden Tam Bửu und Phi Lai und das Beinhaus liegen nah beieinander am Fuß des Berges. Dies ist ein Ort des Gedenkens. Bitte bewahren Sie Stille.",
+      "h1": "Pagode Tam Bửu", "h2": "Pagode Phi Lai", "h3": "Beinhaus von Ba Chúc"
+    },
+    "ket": {
+      "name": "Papageienberg", "epithet": "Ein Fels wie ein Vogelkopf", "commune": "Stadtteil Thới Sơn",
+      "summary": "Nahe dem Gipfel ragt ein riesiger Fels hervor wie der Kopf eines Papageis. Pilger nennen den Berg Ông Két, Herr Papagei.",
+      "location": "Stadtteil Thới Sơn, Provinz An Giang, östlich des früheren Ortes Nhà Bàng.",
+      "terrain": "Ein rundlicher Berg, in jeder Richtung über 1,1 km breit. Eine etwa 600 m lange Treppe mit Geländer führt zum Gipfel.",
+      "history": "1851 kamen Đoàn Minh Huyên und seine Schüler an den Fuß des Berges, machten das Land urbar und gründeten die Dörfer Hưng Thới und Xuân Sơn, aus denen später Thới Sơn wurde. Das Gemeinschaftshaus und die Pagode von Thới Sơn sind mit dieser Gründerzeit verbunden.",
+      "legend": "Am Weg nach oben liegen der Feenhof, der Feenbrunnen und viele Schreine, um die sich Volkserzählungen ranken. Der Überlieferung nach lebte der ehrwürdige Cử Đa hier als Einsiedler in einer Felshöhle.",
+      "elevationNote": "266 m laut OpenStreetMap, nahe an den Radardaten. Die vietnamesische Wikipedia nennt 225 m.",
+      "visit": "Steigen Sie die Treppe früh am Morgen hinauf, dann ist es kühler. Am Fuß des Berges stehen das Gemeinschaftshaus und die Pagode von Thới Sơn sowie die Pagode Phước Điền.",
+      "h1": "Schnabel des Ông Két", "h2": "Gemeinschaftshaus Thới Sơn", "h3": "Pagode Phước Điền"
+    },
+    "nuoc": {
+      "name": "Wasserberg", "epithet": "Kleine Insel der Flutzeit", "commune": "Gemeinde Ba Chúc",
+      "summary": "Der kleinste Berg von Thất Sơn. Bevor es Deiche gab, machte ihn das Hochwasser jedes Jahr zur Insel.",
+      "location": "Gemeinde Ba Chúc, Provinz An Giang, mitten in den Feldern, etwa 600 m vom Elefantenberg entfernt.",
+      "terrain": "Mit 54 m Höhe und 1.070 m Umfang gleicht er einem großen Steingarten mit einigen alten Bäumen und kleinen Höhlen.",
+      "history": "Die Pagode Linh Bửu am Fuß des Berges ließ Ngô Lợi 1884 erbauen, im Jahr Giáp Thân.",
+      "legend": "Der Überlieferung nach war auf dem Gipfel einst eine Steinsäule mit chinesischen Schriftzeichen vergraben, mit der jemand die Drachenader bannen wollte. Ngô Lợi ließ sie ausgraben und zerstören.",
+      "elevationNote": "54 m laut Wikipedia. Der Berg ist zu klein, um in Radardaten mit 30 m Auflösung richtig zu erscheinen.",
+      "visit": "Lässt sich an einem halben Tag gut mit dem Elefantenberg und den Pagoden von Ba Chúc verbinden.",
+      "h1": "Pagode Linh Bửu", "h2": "Felder unter Wasser", "h3": "Weg zum Elefantenberg"
+    }
+  },
+  "photos": {
+    "ket-rock": "Schnabel des Ông Két auf dem Papageienberg", "maitreya": "Maitreya-Statue auf dem Berg Cấm", "van-linh": "Pagode Vạn Linh auf dem Berg Cấm", "van-linh-tower": "Turm der Pagode Vạn Linh", "phat-lon": "Hinterhof der Pagode Phật Lớn",
+    "ta-pa-lake": "Steinbruchsee Tà Pạ, Tri Tôn", "ta-pa-view": "Blick vom Hügel Tà Pạ", "palms-sunset": "Zuckerpalmen hinter der Pagode Sđach Toth", "ox-race": "Ochsenrennen von Bảy Núi", "xa-ton": "Haupthalle der Pagode Xà Tón", "xa-ton-stupas": "Urnenstupas der Pagode Xà Tón", "xa-ton-pond": "Lotusteich vor der Pagode Xà Tón",
+    "buddhas": "Buddhastatuen in der Haupthalle der Pagode Xà Tón", "tam-buu": "Pagode Tam Bửu, Ba Chúc", "phi-lai": "Pagode Phi Lai, Ba Chúc", "ta-miet": "Pagode Tà Miệt, Lương Phi", "poles": "Pagode Poles, Cô Tô", "palm-fruit": "Beim Öffnen einer Palmfrucht", "palm-fields": "Reisfelder und Zuckerpalmen im Grenzland",
+    "tra-su": "Der Wald Trà Sư von oben", "flood-canal": "Kanal im Kajeputwald zur Hochwasserzeit", "flood-storm": "Kahn unter Gewitterwolken", "paddy-stream": "Ein Graben durch das Reisfeld", "flood-dusk": "Überflutete Felder am Abend", "buffalo": "Büffel auf dem Heimweg am Abend", "dusk-field": "Sonnenuntergang über den Feldern",
+    "flood-trees": "Bäume, gespiegelt im Wasser der Felder", "flood-gold": "Letztes Licht in der Hochwasserzeit", "flood-mountain": "Ferner Berg hinter überfluteten Feldern", "nam-can": "Pagode Năm Căn Cổ Tự am Fuß des Berges Trà Sư", "tuc-dup": "Nachgestellte Szene in der Höhle Tức Dụp"
+  }
+}

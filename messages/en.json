@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Thất Sơn: The Sacred Seven",
+    "description": "Explore the seven mountains of An Giang, Vietnam on 3D terrain built from real elevation data, with sourced history, legends and places to visit.",
+    "tagline": "Seven Mountains. One Legendary Land."
+  },
+  "nav": {
+    "home": "Home", "explore": "Explore", "map": "Map", "culture": "Culture", "gallery": "Gallery", "about": "About",
+    "menu": "Open menu", "close": "Close", "skip": "Skip to main content", "language": "Language", "toLight": "Switch to light theme", "toDark": "Switch to dark theme"
+  },
+  "common": {
+    "metres": "{value} m", "km": "{value} km", "viewDetail": "View details", "overview": "Back to overview", "previous": "Previous", "next": "Next",
+    "recorded": "On record", "oral": "Told by word of mouth", "photoBy": "Photo: {author}, {license}", "sources": "Sources", "loading": "Raising the terrain",
+    "noWebgl": "This browser does not support WebGL, so the 3D scene is replaced by contour drawings."
+  },
+  "hero": {
+    "title": "Thất Sơn", "subtitle": "The Sacred Seven", "line1": "Touch the legend.", "line2": "Discover the endless beauty of An Giang's Seven Mountains.",
+    "start": "Begin the journey", "openMap": "Explore the 3D map", "scroll": "Scroll into the mountains"
+  },
+  "mountains": {
+    "title": "The seven mountains", "intro": "Seven separate mountains rise from a delta as flat as water. Pick a name to fly there.",
+    "hint": "Click a mountain", "elevation": "Elevation", "commune": "Commune"
+  },
+  "map": {
+    "title": "Map of the Seven Mountains", "intro": "Placed at their real coordinates. Heights are exaggerated {factor} times so you can read them.",
+    "tour": "Explore the whole journey", "stopTour": "Stop the journey", "zoomIn": "Zoom in", "zoomOut": "Zoom out", "reset": "Reset view",
+    "controls": "Drag to rotate, hold Shift to pan, Ctrl and scroll to zoom", "controlsTouch": "Use two fingers to rotate and zoom",
+    "disclaimer": "The line of light joins summits as the crow flies. It is not a road.", "north": "North", "pick": "Choose a mountain"
+  },
+  "journey": {
+    "title": "A journey through seven mountains", "intro": "From the parrot rock in the north, down to Cô Tô, then back to the valley of Ba Chúc.",
+    "stage": "Stage {n} of 7", "toNext": "{km} km in a straight line to {name}", "end": "End of the journey", "explore": "Explore {name}", "places": "Worth a stop", "progress": "Journey progress"
+  },
+  "culture": {
+    "title": "Culture and legends",
+    "intro": "Vietnamese settlers, Khmer villages and hermits have all left their mark on these mountains. We keep what books record apart from what people tell each other.",
+    "khmer": { "title": "Khmer villages at the foot of the hills", "body": "Xà Tón Pagoda in Tri Tôn is the oldest Khmer pagoda in An Giang and holds more palm-leaf manuscripts than any other in Vietnam. Work on the present hall began in 1896, with four rows of ironwood columns and a Naga lying along the ridge of its roof." },
+    "khmerOral": { "body": "People say the land was once so overgrown that monkeys swung through it holding on to one another. The pagoda took its name from the sight: xvay for monkey, ton for clinging." },
+    "faith": { "title": "Mountains for hermits", "body": "In 1851 Đoàn Minh Huyên, the Buddha Master of Tây An, led followers of Bửu Sơn Kỳ Hương to clear land below Két. In 1876 Ngô Lợi founded villages around Tượng and began the Tứ Ân Hiếu Nghĩa faith.", "quote": "For the Buddha's path, go to Phú Yên. To become an immortal, go to the Seven Mountains.", "quoteBy": "Folk saying" },
+    "temples": { "title": "Pagodas in the clouds", "body": "In 1927 the monk Thích Thiện Quang built a hut of bamboo and leaves beside Thủy Liêm Lake. It became Vạn Linh Pagoda, 535 m above the sea. Across the water stand Phật Lớn Pagoda and a statue of Maitreya, recognised in 2006 as the largest in Vietnam." },
+    "history": { "title": "Which seven?", "body": "The name Thất Sơn appears in the 19th-century gazetteer Đại Nam nhất thống chí, but its seven differ from today's. This site follows the list Trần Thanh Phương published in 1984, now widely accepted. The region has 37 named mountains in all." },
+    "legends": { "title": "What people tell", "body": "Immortals from Cấm and Dài carried stones all night and stacked them up, and by sunrise they had made Cô Tô. On Nước, someone buried a pillar carved with Chinese characters to bind the dragon vein. Ngô Lợi later had it dug up and destroyed." },
+    "life": { "title": "Palms and high water", "body": "Sugar palms edge the rice fields of Tri Tôn and Tịnh Biên, and their sap is boiled down to sugar. From about the seventh to the tenth lunar month the floods arrive, and the fields below the mountains turn into a sea." },
+    "festivals": { "title": "Mud under the hooves", "body": "The Bảy Núi ox race is held around Sene Dolta, as the eighth lunar month turns to the ninth. Pairs of oxen pull a harrow down a flooded 120 m track. In 2016 it joined Vietnam's national list of intangible cultural heritage." }
+  },
+  "discover": {
+    "title": "Around the Seven Mountains", "intro": "Seven stops between and around the peaks.", "where": "Where", "tip": "When you go", "noPhoto": "Terrain drawing. We have no suitably licensed photo yet.",
+    "ta-pa": { "name": "Tà Pạ Lake", "text": "The lake formed after quarrying ended on Tà Pạ hill. Its water lies clear, green and still between walls of rock.", "tip": "The edge is steep and rocky, so watch your step." },
+    "tuc-dup": { "name": "Tức Dụp Hill", "text": "A mass of boulders on the western side of Cô Tô. The maze of caves inside served as a resistance base. The Khmer name means water all year round.", "tip": "Go in the morning or after 3 pm to avoid the harshest sun." },
+    "soai-so": { "name": "Soài So Lake", "text": "A reservoir of about 5 hectares on the eastern side of Cô Tô, dug between 1986 and 1994 for irrigation and household water.", "tip": "Easy to combine with Tà Pạ Lake in half a day." },
+    "van-linh": { "name": "Vạn Linh Pagoda", "text": "A pagoda at 535 m, below Bồ Hong peak and beside Thủy Liêm Lake. Its nine-storey Quan Âm tower looks out over the range.", "tip": "Reach it by road or by the Cấm Mountain cable car." },
+    "phat-lon": { "name": "Phật Lớn Pagoda", "text": "A meditation monastery by Thủy Liêm Lake, next to the Maitreya statue. Most sources give the statue's height as 33.6 m; the newspaper Quốc tế gives 30 m.", "tip": "Dress modestly to enter the main hall." },
+    "xa-ton": { "name": "Xà Tón Pagoda", "text": "The Khmer pagoda in the centre of Tri Tôn, keeper of scriptures written on palm leaves.", "tip": "Chol Chnam Thmay, the Khmer new year, falls around 13 to 15 April." },
+    "tra-su": { "name": "Trà Sư Cajuput Forest", "text": "A flooded forest of 845 hectares with 70 species of birds, among them the painted stork. It became a protected landscape in 2003.", "tip": "Visit by motorised sampan and rowing boat." }
+  },
+  "gallery": {
+    "title": "Gallery", "intro": "Real photographs from the Seven Mountains and the land around them, all freely licensed.", "all": "All", "mountain": "Mountains", "dusk": "Dawn and dusk", "temple": "Temples", "culture": "Daily life", "water": "High water", "above": "From above",
+    "open": "Open photo: {caption}", "count": "{current} of {total}"
+  },
+  "final": {
+    "title1": "Seven Mountains.", "title2": "Countless Stories.", "line1": "Thất Sơn is more than a place.", "line2": "It is where nature, culture and legend become one.", "cta": "Continue exploring"
+  },
+  "footer": {
+    "about": "Thất Sơn is a digital story about the Seven Mountains of An Giang. It is not an official tourism website.", "credits": "Sources and licences", "data": "Terrain: Terrain Tiles. Map: © OpenStreetMap contributors.", "updated": "Commune names follow Resolution 1654/NQ-UBTVQH15, in force since 2025."
+  },
+  "detail": {
+    "back": "Back to the seven mountains", "hanViet": "Sino-Vietnamese name", "english": "English name", "location": "Location", "coordinates": "Summit coordinates", "terrain": "Terrain", "history": "History", "legend": "Legend", "highlights": "What to see", "visit": "When you visit", "contour": "Contour lines drawn from elevation data", "next": "Next mountain", "elevationSources": "Sources differ on the elevation"
+  },
+  "credits": {
+    "title": "Sources and licences", "intro": "Every figure on this site leads back to a public source. Where sources disagree, we give both.",
+    "dataTitle": "Data and documents", "photosTitle": "Photographs", "photosNote": "Photographs from Wikimedia Commons, resized for the web.", "modelTitle": "About the 3D model",
+    "modelNote": "The terrain is built from radar data at roughly 30 m resolution, with heights exaggerated 2.2 times. Nước Mountain is too small for that resolution, so it is rebuilt from its published height of 54 m and circumference of 1,070 m. Trees, clouds and light are illustrative."
+  },
+  "notFound": { "title": "This path is not on the map", "body": "The page you want does not exist or has moved.", "cta": "Go to the home page" },
+  "m": {
+    "cam": {
+      "name": "Cấm Mountain", "epithet": "Roof of the delta", "commune": "Núi Cấm commune",
+      "summary": "The highest mountain in the Mekong Delta. Near the top are a lake, pagodas and a community that lives among the clouds all year.",
+      "location": "Núi Cấm commune, An Giang province. About 37 km by road from Châu Đốc and 90 km from Long Xuyên.",
+      "terrain": "A steep massif 28.6 km around with five main crests, known locally as vồ. Bồ Hong is the highest, followed by Đầu, Bà, Thiên Tuế and Ông Bướm.",
+      "history": "The name Cấm Sơn appears in the gazetteer Đại Nam nhất thống chí. Earlier, Trịnh Hoài Đức's Gia Định thành thông chí called the mountain Đoài Tốn. In 1927 the monk Thích Thiện Quang built the hut that grew into Vạn Linh Pagoda.",
+      "legend": "Cấm means forbidden, and there is more than one story why. In one, the Buddha Master of Tây An forbade his followers to build here, to keep the place sacred. In another, Nguyễn Ánh hid on the mountain while his men spread tales of wild beasts to keep people away.",
+      "elevationNote": "705 m according to Wikipedia and OpenStreetMap. Some news reports give 710 m or 716 m.",
+      "visit": "A concrete road climbs the mountain, and a cable car has run since February 2015. Check hours and fares with the resort before you go.",
+      "h1": "Vạn Linh Pagoda", "h2": "Maitreya Buddha statue", "h3": "Thủy Liêm Lake"
+    },
+    "dai-nam-gieng": {
+      "name": "Five Wells Mountain", "epithet": "Five hollows on its back", "commune": "Thới Sơn ward, Tịnh Biên ward, An Cư commune",
+      "summary": "Also called Little Dài. Five hollows as deep as wells lie among the orchards on its slopes.",
+      "location": "Mostly in Thới Sơn ward, with its western and eastern sides in Tịnh Biên ward and An Cư commune, An Giang province.",
+      "terrain": "It rises to 265 m, measures 8,751 m around and is the fourth highest of the seven. Pale granite shows between groves of mango, pomelo, durian and dragon fruit.",
+      "history": "The mountain is on the list of seven that Trần Thanh Phương published in 1984. Older lists leave it out. We have not found any documents on its own history.",
+      "legend": "The name simply describes the land: five hollows like the mouths of five wells. We found no legend with a clear source, so we leave this blank rather than invent one.",
+      "elevationNote": "265 m according to Wikipedia and OpenStreetMap.",
+      "visit": "The ground is rough and services are few. Ask for directions at the foot of the mountain and go with someone who knows it.",
+      "h1": "The five hollows", "h2": "Hillside orchards", "h3": "View across to Két"
+    },
+    "co-to": {
+      "name": "Cô Tô Mountain", "epithet": "A phoenix over the fields", "commune": "Tri Tôn, Ô Lâm and Cô Tô communes",
+      "summary": "The second highest of the seven. Beneath its boulders runs a honeycomb of caves.",
+      "location": "The summit is in Tri Tôn commune. The western side, with Tức Dụp Hill, is in Ô Lâm commune, An Giang province.",
+      "terrain": "The mountain is 5.8 km long and 3.7 km wide. Huge boulders lie stacked on one another, leaving gaps, caves and hidden passages.",
+      "history": "The caves of Tức Dụp Hill were a resistance base, with a hall that held about 150 people. Newspapers of the time called it the two-million-dollar hill, after the cost of the bombs dropped on it.",
+      "legend": "One story says immortals from Cấm and Dài carried stones all night and by sunrise had stacked up a mountain. Another says fairies made it in a game of throwing rocks. The plainer explanation is that it looks like an upturned bowl, a tô.",
+      "elevationNote": "614 m according to Wikipedia and OpenStreetMap.",
+      "visit": "The paths are still rough. Go with someone experienced and stay off the mountain in bad weather.",
+      "h1": "Tức Dụp Hill", "h2": "Soài So Lake", "h3": "Điện Chuông, where the rocks ring like bells"
+    },
+    "dai": {
+      "name": "Dài Mountain", "epithet": "The lying dragon", "commune": "Ô Lâm, Ba Chúc and Tri Tôn communes",
+      "summary": "The longest of the seven, stretched over about 8 km like a dragon at rest.",
+      "location": "Spread across the communes of Ô Lâm, Ba Chúc and Tri Tôn, An Giang province.",
+      "terrain": "Slopes of more than 25 degrees, mostly hard rock. The forest still holds dipterocarp, ironwood, cinnamon and gõ mật, with orchards and hill plots below.",
+      "history": "From 1962 to 1967 Ô Tà Sóc was the base of the An Giang provincial party committee. It was listed as a national historic site on 28 December 2001.",
+      "legend": "Ngọa Long means lying dragon, after the mountain's shape. An older name is Ốc Nhẫm. We have found no better sourced legend about the name.",
+      "elevationNote": "554 m according to OpenStreetMap, which matches the radar data. Vietnamese Wikipedia gives 580 m.",
+      "visit": "The main stop is the Ô Tà Sóc historic site, about 11 km from the centre of Tri Tôn.",
+      "h1": "Ô Tà Sóc base", "h2": "Ma Thiên Lãnh Hill", "h3": "Ô Tà Sóc Lake"
+    },
+    "tuong": {
+      "name": "Elephant Mountain", "epithet": "The elephant by the valley", "commune": "Ba Chúc commune",
+      "summary": "A low, elephant-shaped mountain beside the Ba Chúc valley and the temples of the Tứ Ân Hiếu Nghĩa faith.",
+      "location": "Ba Chúc commune, An Giang province, near the Vĩnh Tế canal and the Cambodian border.",
+      "terrain": "It is 145 m high and 3,825 m around, with many small caves. From a distance its ridge looks like an elephant's back.",
+      "history": "According to the An Giang gazetteer, Ngô Lợi brought his followers here to found villages in 1876. In April 1978 Pol Pot's forces entered Ba Chúc and killed 3,157 civilians, many of them sheltering in the mountain's caves. The Ba Chúc ossuary is their memorial.",
+      "legend": "The name comes from the shape of an elephant. The writer Sơn Nam recorded an old verse about Ba Chúc, with its shrine in front and pagoda behind, where country traders brushed shoulders.",
+      "elevationNote": "145 m according to Wikipedia and OpenStreetMap.",
+      "visit": "Tam Bửu Pagoda, Phi Lai Pagoda and the ossuary stand close together below the mountain. This is a place of remembrance, so please keep quiet.",
+      "h1": "Tam Bửu Pagoda", "h2": "Phi Lai Pagoda", "h3": "Ba Chúc ossuary"
+    },
+    "ket": {
+      "name": "Parrot Mountain", "epithet": "A rock like a bird's head", "commune": "Thới Sơn ward",
+      "summary": "Near the summit a giant rock juts out like a parrot's head. Pilgrims call the mountain Ông Két, Lord Parrot.",
+      "location": "Thới Sơn ward, An Giang province, east of the former town of Nhà Bàng.",
+      "terrain": "A rounded mass more than 1.1 km across. A stairway about 600 m long, with safety rails, leads to the top.",
+      "history": "In 1851 Đoàn Minh Huyên and his disciples came to clear the land below and founded the villages of Hưng Thới and Xuân Sơn, later joined as Thới Sơn. The communal house and pagoda of Thới Sơn date back to that settlement.",
+      "legend": "The way up passes the Fairy Yard, the Fairy Well and shrines tied to folk tales. The sage Cử Đa is said to have practised in a cave here.",
+      "elevationNote": "266 m according to OpenStreetMap, close to the radar data. Vietnamese Wikipedia gives 225 m.",
+      "visit": "Climb the steps early, while it is cool. Thới Sơn communal house, Thới Sơn Pagoda and Phước Điền Pagoda are at the foot.",
+      "h1": "The parrot's beak", "h2": "Thới Sơn communal house", "h3": "Phước Điền Pagoda"
+    },
+    "nuoc": {
+      "name": "Water Mountain", "epithet": "A small island in the flood", "commune": "Ba Chúc commune",
+      "summary": "The smallest of the seven. Before the dykes were built, the yearly flood turned it into an island.",
+      "location": "Ba Chúc commune, An Giang province, among rice fields about 600 m from Elephant Mountain.",
+      "terrain": "It is 54 m high and 1,070 m around, like a large garden rockery with a few old trees and small caves.",
+      "history": "Ngô Lợi had Linh Bửu Pagoda built at its foot in 1884.",
+      "legend": "It is said that a stone pillar carved with Chinese characters was once buried on the summit to bind the dragon vein. Ngô Lợi had it dug up and destroyed.",
+      "elevationNote": "54 m according to Wikipedia. The mountain is too small for 30 m radar data to show correctly.",
+      "visit": "Easy to combine with Elephant Mountain and the Ba Chúc pagodas in half a day.",
+      "h1": "Linh Bửu Pagoda", "h2": "Flooded fields", "h3": "Path to Elephant Mountain"
+    }
+  },
+  "photos": {
+    "ket-rock": "The parrot rock on Két", "maitreya": "Maitreya Buddha on Cấm Mountain", "van-linh": "Vạn Linh Pagoda on Cấm Mountain", "van-linh-tower": "Tower of Vạn Linh Pagoda", "phat-lon": "Rear courtyard of Phật Lớn Pagoda",
+    "ta-pa-lake": "Tà Pạ quarry lake, Tri Tôn", "ta-pa-view": "View from Tà Pạ hill", "palms-sunset": "Sugar palms behind Sđach Toth Pagoda", "ox-race": "The Bảy Núi ox race", "xa-ton": "Main hall of Xà Tón Pagoda", "xa-ton-stupas": "Stupas at Xà Tón Pagoda", "xa-ton-pond": "Lotus pond at Xà Tón Pagoda",
+    "buddhas": "Buddha statues inside Xà Tón Pagoda", "tam-buu": "Tam Bửu Pagoda, Ba Chúc", "phi-lai": "Phi Lai Pagoda, Ba Chúc", "ta-miet": "Tà Miệt Pagoda, Lương Phi", "poles": "Poles Pagoda, Cô Tô", "palm-fruit": "Opening sugar palm fruit", "palm-fields": "Rice and sugar palms near the border",
+    "tra-su": "Trà Sư forest from above", "flood-canal": "A canal through flooded cajuput", "flood-storm": "A sampan under storm clouds", "paddy-stream": "A ditch through the rice", "flood-dusk": "Flooded fields at dusk", "buffalo": "Buffalo heading home", "dusk-field": "Sunset over the fields",
+    "flood-trees": "Trees mirrored in the flood", "flood-gold": "Last light in the high-water season", "flood-mountain": "A far mountain beyond the water", "nam-can": "Năm Căn Pagoda below Trà Sư hill", "tuc-dup": "A reconstructed scene inside Tức Dụp cave"
+  }
+}

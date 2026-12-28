@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Thất Sơn: The Sacred Seven",
+    "description": "Khám phá bảy ngọn núi của An Giang trên địa hình 3D dựng từ dữ liệu cao độ thật, cùng lịch sử, truyền thuyết và những điểm đến đã kiểm chứng nguồn.",
+    "tagline": "Bảy ngọn núi. Một vùng đất huyền thoại."
+  },
+  "nav": {
+    "home": "Trang chủ", "explore": "Khám phá", "map": "Bản đồ", "culture": "Văn hóa", "gallery": "Thư viện", "about": "Giới thiệu",
+    "menu": "Mở menu", "close": "Đóng", "skip": "Đến nội dung chính", "language": "Ngôn ngữ", "toLight": "Chuyển sang giao diện sáng", "toDark": "Chuyển sang giao diện tối"
+  },
+  "common": {
+    "metres": "{value} m", "km": "{value} km", "viewDetail": "Xem chi tiết", "overview": "Về toàn cảnh", "previous": "Trước", "next": "Tiếp",
+    "recorded": "Sử liệu ghi nhận", "oral": "Chuyện truyền miệng", "photoBy": "Ảnh: {author}, {license}", "sources": "Nguồn", "loading": "Đang dựng địa hình",
+    "noWebgl": "Trình duyệt này không hỗ trợ WebGL, nên cảnh 3D được thay bằng bản vẽ đường đồng mức."
+  },
+  "hero": {
+    "title": "Thất Sơn", "subtitle": "The Sacred Seven", "line1": "Chạm vào huyền thoại.", "line2": "Khám phá vẻ đẹp bất tận của Bảy Núi An Giang.",
+    "start": "Bắt đầu hành trình", "openMap": "Khám phá bản đồ 3D", "scroll": "Cuộn để đi vào núi"
+  },
+  "mountains": {
+    "title": "Bảy ngọn núi", "intro": "Giữa đồng bằng phẳng lặng, bảy ngọn núi đứng tách rời nhau. Chọn một tên để bay đến đó.",
+    "hint": "Bấm vào một ngọn núi", "elevation": "Độ cao", "commune": "Địa bàn"
+  },
+  "map": {
+    "title": "Bản đồ Bảy Núi", "intro": "Vị trí theo tọa độ thật. Độ cao được phóng đại {factor} lần để dễ quan sát.",
+    "tour": "Khám phá toàn bộ hành trình", "stopTour": "Dừng hành trình", "zoomIn": "Phóng to", "zoomOut": "Thu nhỏ", "reset": "Đặt lại góc nhìn",
+    "controls": "Kéo để xoay, giữ Shift để di chuyển, Ctrl và cuộn để phóng to", "controlsTouch": "Dùng hai ngón để xoay và phóng to",
+    "disclaimer": "Nét sáng nối các đỉnh theo đường chim bay, không phải đường giao thông.", "north": "Bắc", "pick": "Chọn núi"
+  },
+  "journey": {
+    "title": "Hành trình qua bảy ngọn núi", "intro": "Từ mỏ Ông Két ở phía bắc xuống Cô Tô, rồi vòng về thung lũng Ba Chúc.",
+    "stage": "Chặng {n} trên 7", "toNext": "{km} km đường chim bay đến {name}", "end": "Điểm cuối hành trình", "explore": "Khám phá {name}", "places": "Đáng ghé", "progress": "Tiến độ hành trình"
+  },
+  "culture": {
+    "title": "Văn hóa và truyền thuyết",
+    "intro": "Người Việt, người Khmer và những bậc ẩn tu cùng để lại dấu vết trên vùng núi này. Chúng tôi tách riêng điều sử sách ghi lại và điều người dân kể cho nhau.",
+    "khmer": { "title": "Phum sóc dưới chân núi", "body": "Chùa Xà Tón ở Tri Tôn là ngôi chùa Khmer cổ nhất An Giang và lưu giữ nhiều kinh lá buông nhất Việt Nam. Chính điện hiện nay được khởi công năm 1896, với bốn hàng cột gỗ căm xe và rắn thần Naga nằm dọc nóc mái." },
+    "khmerOral": { "body": "Theo lời kể, vùng này xưa rậm rạp, khỉ đeo nhau chuyền trên cành. Người ta lấy cảnh ấy đặt tên chùa: xvay là khỉ, ton là đeo." },
+    "faith": { "title": "Núi của người tu", "body": "Năm 1851, Đoàn Minh Huyên, tức Phật Thầy Tây An, đưa tín đồ Bửu Sơn Kỳ Hương đến chân núi Két khai hoang. Năm 1876, Ngô Lợi lập làng quanh núi Tượng và mở đạo Tứ Ân Hiếu Nghĩa.", "quote": "Tu Phật Phú Yên, tu tiên Bảy Núi.", "quoteBy": "Câu nói dân gian" },
+    "temples": { "title": "Chùa trên mây", "body": "Năm 1927, nhà sư Thích Thiện Quang dựng một am tre lá bên hồ Thủy Liêm. Am ấy trở thành chùa Vạn Linh ở độ cao 535 m. Đối diện là chùa Phật Lớn và tượng Phật Di Lặc, xác lập kỷ lục tượng Di Lặc lớn nhất Việt Nam năm 2006." },
+    "history": { "title": "Bảy ngọn nào?", "body": "Tên Thất Sơn có trong Đại Nam nhất thống chí, nhưng danh sách bảy ngọn trong sách ấy khác ngày nay. Danh sách trên trang này theo Trần Thanh Phương, công bố năm 1984 và được nhiều người đồng thuận. Toàn vùng có 37 ngọn núi đã đặt tên." },
+    "legends": { "title": "Những điều người ta kể", "body": "Các vị tiên từ núi Cấm và núi Dài khiêng đá xếp chồng suốt đêm, đến bình minh thì thành núi Cô Tô. Trên núi Nước, có người chôn một trụ đá khắc chữ Hán để trấn long mạch, về sau Ngô Lợi cho đào lên phá bỏ." },
+    "life": { "title": "Thốt nốt và mùa nước", "body": "Hàng thốt nốt viền các thửa ruộng Tri Tôn, Tịnh Biên, cho nước ngọt để nấu đường. Khoảng tháng 7 đến tháng 10 âm lịch là mùa nước nổi, khi đồng ruộng quanh chân núi thành biển nước." },
+    "festivals": { "title": "Bùn tung dưới chân bò", "body": "Hội đua bò Bảy Núi diễn ra dịp lễ Sene Dolta, cuối tháng 8 đầu tháng 9 âm lịch. Từng đôi bò kéo bừa lao qua đường đua 120 m ngập nước. Năm 2016, hội được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia." }
+  },
+  "discover": {
+    "title": "Quanh Bảy Núi", "intro": "Bảy điểm dừng nằm giữa và quanh các ngọn núi.", "where": "Vị trí", "tip": "Khi đến", "noPhoto": "Bản vẽ địa hình. Chưa có ảnh mang giấy phép phù hợp.",
+    "ta-pa": { "name": "Hồ Tà Pạ", "text": "Hồ hình thành sau khi núi Tà Pạ ngừng khai thác đá. Nước xanh trong, phẳng lặng giữa vách đá.", "tip": "Mép hồ dốc và nhiều đá, hãy đi cẩn thận." },
+    "tuc-dup": { "name": "Đồi Tức Dụp", "text": "Khối đá tảng ở sườn tây núi Cô Tô, bên trong là mê cung hang động từng làm căn cứ kháng chiến. Tên Khmer có nghĩa là nước chảy quanh năm.", "tip": "Đi buổi sáng hoặc sau 15 giờ để tránh nắng gắt." },
+    "soai-so": { "name": "Hồ Soài So", "text": "Hồ nhân tạo khoảng 5 ha ở sườn đông núi Cô Tô, đào từ năm 1986 đến 1994 để tưới tiêu và cấp nước sinh hoạt.", "tip": "Có thể ghép cùng hồ Tà Pạ trong một buổi." },
+    "van-linh": { "name": "Chùa Vạn Linh", "text": "Ngôi chùa ở độ cao 535 m, dưới chân vồ Bồ Hong và bên hồ Thủy Liêm. Tháp Quan Âm chín tầng nhìn ra cả vùng núi.", "tip": "Lên bằng đường bộ hoặc cáp treo Núi Cấm." },
+    "phat-lon": { "name": "Chùa Phật Lớn", "text": "Thiền viện bên hồ Thủy Liêm, cạnh tượng Phật Di Lặc. Phần lớn nguồn ghi tượng cao 33,6 m, Báo Quốc tế ghi 30 m.", "tip": "Trang phục kín đáo khi vào chánh điện." },
+    "xa-ton": { "name": "Chùa Xà Tón", "text": "Ngôi chùa Khmer ở trung tâm Tri Tôn, nơi giữ những bộ kinh viết trên lá buông.", "tip": "Tết Chol Chnam Thmay diễn ra khoảng 13 đến 15 tháng 4 dương lịch." },
+    "tra-su": { "name": "Rừng tràm Trà Sư", "text": "Rừng ngập nước 845 ha với 70 loài chim, trong đó có giang sen. Khu bảo vệ cảnh quan được thành lập năm 2003.", "tip": "Tham quan bằng tắc ráng và xuồng chèo." }
+  },
+  "gallery": {
+    "title": "Thư viện ảnh", "intro": "Ảnh thật chụp tại Bảy Núi và vùng lân cận, đều có giấy phép tự do.", "all": "Tất cả", "mountain": "Núi", "dusk": "Bình minh và hoàng hôn", "temple": "Đền chùa", "culture": "Đời sống", "water": "Mùa nước", "above": "Từ trên cao",
+    "open": "Mở ảnh: {caption}", "count": "{current} trên {total}"
+  },
+  "final": {
+    "title1": "Seven Mountains.", "title2": "Countless Stories.", "line1": "Thất Sơn không chỉ là một vùng đất.", "line2": "Đó là nơi thiên nhiên, văn hóa và huyền thoại hòa làm một.", "cta": "Tiếp tục hành trình khám phá"
+  },
+  "footer": {
+    "about": "Thất Sơn là dự án kể chuyện số về Bảy Núi, An Giang. Đây không phải trang chính thức của cơ quan du lịch.", "credits": "Nguồn và giấy phép", "data": "Địa hình: Terrain Tiles. Bản đồ: © OpenStreetMap contributors.", "updated": "Địa danh hành chính theo Nghị quyết 1654/NQ-UBTVQH15, hiệu lực từ 2025."
+  },
+  "detail": {
+    "back": "Về bảy ngọn núi", "hanViet": "Tên Hán Việt", "english": "Tên tiếng Anh", "location": "Vị trí", "coordinates": "Tọa độ đỉnh", "terrain": "Địa hình", "history": "Lịch sử", "legend": "Truyền thuyết", "highlights": "Điểm tham quan", "visit": "Khi ghé thăm", "contour": "Đường đồng mức dựng từ dữ liệu cao độ", "next": "Ngọn núi kế tiếp", "elevationSources": "Các nguồn ghi độ cao khác nhau"
+  },
+  "credits": {
+    "title": "Nguồn và giấy phép", "intro": "Mọi số liệu trên trang này đều dẫn về một nguồn công khai. Khi các nguồn khác nhau, chúng tôi ghi lại cả hai.",
+    "dataTitle": "Dữ liệu và tài liệu", "photosTitle": "Ảnh", "photosNote": "Ảnh từ Wikimedia Commons, đã giảm kích thước để hiển thị trên web.", "modelTitle": "Về mô hình 3D",
+    "modelNote": "Địa hình dựng từ dữ liệu radar độ phân giải khoảng 30 m, phóng đại chiều cao 2,2 lần. Núi Nước quá nhỏ so với độ phân giải này nên được dựng lại theo chiều cao 54 m và chu vi 1.070 m đã công bố. Cây cối, mây và ánh sáng là minh họa."
+  },
+  "notFound": { "title": "Lối này không có trên bản đồ", "body": "Trang bạn tìm không tồn tại hoặc đã đổi địa chỉ.", "cta": "Về trang chủ" },
+  "m": {
+    "cam": {
+      "name": "Núi Cấm", "epithet": "Nóc nhà của đồng bằng", "commune": "Xã Núi Cấm",
+      "summary": "Ngọn núi cao nhất đồng bằng sông Cửu Long. Trên gần đỉnh có hồ, chùa và một cộng đồng sống quanh năm trong mây.",
+      "location": "Xã Núi Cấm, tỉnh An Giang. Cách phường Châu Đốc khoảng 37 km và phường Long Xuyên khoảng 90 km theo đường bộ.",
+      "terrain": "Khối núi dốc có chu vi 28,6 km với năm chỏm chính, người địa phương gọi là vồ. Vồ Bồ Hong cao nhất, tiếp theo là vồ Đầu, vồ Bà, vồ Thiên Tuế và vồ Ông Bướm.",
+      "history": "Tên Cấm Sơn xuất hiện trong Đại Nam nhất thống chí. Trước đó, Gia Định thành thông chí của Trịnh Hoài Đức gọi núi này là Đoài Tốn. Năm 1927, nhà sư Thích Thiện Quang dựng am tre lá, tiền thân của chùa Vạn Linh.",
+      "legend": "Có nhiều cách giải thích chữ Cấm. Một chuyện kể Phật Thầy Tây An cấm tín đồ cất nhà trên núi để giữ chốn thiêng. Chuyện khác kể Nguyễn Ánh từng ẩn náu ở đây, và cận thần phao tin có thú dữ để dân không lên núi.",
+      "elevationNote": "705 m theo Wikipedia và OpenStreetMap. Một số bài báo ghi 710 m hoặc 716 m.",
+      "visit": "Có đường bê tông lên núi và cáp treo hoạt động từ tháng 2 năm 2015. Hãy kiểm tra giờ chạy và giá vé với khu du lịch trước khi đi.",
+      "h1": "Chùa Vạn Linh", "h2": "Tượng Phật Di Lặc", "h3": "Hồ Thủy Liêm"
+    },
+    "dai-nam-gieng": {
+      "name": "Núi Dài Năm Giếng", "epithet": "Năm hõm giếng trên lưng núi", "commune": "Phường Thới Sơn, phường Tịnh Biên, xã An Cư",
+      "summary": "Còn gọi là núi Dài Nhỏ. Trên núi có năm chỗ đất trũng sâu như giếng, xen giữa những vườn cây ăn trái.",
+      "location": "Phần lớn thuộc phường Thới Sơn. Sườn tây và sườn đông thuộc phường Tịnh Biên và xã An Cư, tỉnh An Giang.",
+      "terrain": "Núi cao 265 m, chu vi 8.751 m, cao thứ tư trong Bảy Núi. Đá granit sáng màu lộ ra giữa vườn xoài, bưởi, sầu riêng và thanh long.",
+      "history": "Núi có tên trong danh sách bảy ngọn do Trần Thanh Phương công bố năm 1984. Các danh sách cũ hơn không ghi tên này. Chúng tôi chưa tìm thấy tư liệu riêng về lịch sử của núi.",
+      "legend": "Tên núi mô tả đúng hình thế: năm chỗ trũng như năm miệng giếng. Chúng tôi chưa tìm được truyền thuyết nào có nguồn dẫn rõ ràng, nên để trống phần này thay vì kể thêm.",
+      "elevationNote": "265 m theo Wikipedia và OpenStreetMap.",
+      "visit": "Núi hiểm trở và ít dịch vụ. Nên hỏi đường người dân ở chân núi và đi cùng người quen địa hình.",
+      "h1": "Năm hõm giếng", "h2": "Vườn cây ăn trái", "h3": "Tầm nhìn sang núi Két"
+    },
+    "co-to": {
+      "name": "Núi Cô Tô", "epithet": "Phượng hoàng giữa đồng", "commune": "Xã Tri Tôn, xã Ô Lâm, xã Cô Tô",
+      "summary": "Ngọn cao thứ hai của Thất Sơn. Bên trong lớp đá tảng là hệ thống hang động như tổ ong.",
+      "location": "Đỉnh núi thuộc xã Tri Tôn. Sườn tây với đồi Tức Dụp thuộc xã Ô Lâm, tỉnh An Giang.",
+      "terrain": "Núi dài 5,8 km, rộng 3,7 km. Những tảng đá lớn chồng lên nhau tạo thành kẽ, hang và lối đi ngầm.",
+      "history": "Hang động ở đồi Tức Dụp từng là căn cứ kháng chiến, có hội trường chứa khoảng 150 người. Báo chí thời ấy gọi đây là ngọn đồi hai triệu đô la, theo giá trị số bom đạn đã trút xuống.",
+      "legend": "Một chuyện kể các vị tiên từ núi Cấm và núi Dài khiêng đá xếp chồng suốt đêm, bình minh lên thì thành núi. Chuyện khác kể các nàng tiên chơi ném đá mà nên. Cách giải thích đời thường hơn: núi giống cái tô úp.",
+      "elevationNote": "614 m theo Wikipedia và OpenStreetMap.",
+      "visit": "Đường lên còn hiểm trở. Nên đi cùng người có kinh nghiệm và tránh ngày thời tiết xấu.",
+      "h1": "Đồi Tức Dụp", "h2": "Hồ Soài So", "h3": "Điện Chuông, nơi đá gõ vang như chuông"
+    },
+    "dai": {
+      "name": "Núi Dài", "epithet": "Rồng nằm", "commune": "Xã Ô Lâm, xã Ba Chúc, xã Tri Tôn",
+      "summary": "Dãy núi dài nhất trong bảy ngọn, trải khoảng 8 km như một con rồng đang nằm.",
+      "location": "Nằm trên địa bàn ba xã Ô Lâm, Ba Chúc và Tri Tôn, tỉnh An Giang.",
+      "terrain": "Sườn dốc trên 25 độ, phần lớn là đá cứng. Rừng còn dầu, căm xe, quế và gõ mật. Phía dưới là vườn cây và nương rẫy.",
+      "history": "Từ năm 1962 đến 1967, Ô Tà Sóc là căn cứ của Tỉnh ủy An Giang. Nơi này được xếp hạng di tích lịch sử cấp quốc gia ngày 28 tháng 12 năm 2001.",
+      "legend": "Ngọa Long nghĩa là rồng nằm, gọi theo dáng núi. Tên cũ là Ốc Nhẫm. Chúng tôi chưa tìm được truyền thuyết nào có nguồn dẫn rõ ràng hơn về tên này.",
+      "elevationNote": "554 m theo OpenStreetMap, khớp với dữ liệu radar. Wikipedia tiếng Việt ghi 580 m.",
+      "visit": "Điểm đến chính là khu di tích Ô Tà Sóc, cách trung tâm Tri Tôn khoảng 11 km.",
+      "h1": "Căn cứ Ô Tà Sóc", "h2": "Đồi Ma Thiên Lãnh", "h3": "Hồ Ô Tà Sóc"
+    },
+    "tuong": {
+      "name": "Núi Tượng", "epithet": "Con voi bên thung lũng", "commune": "Xã Ba Chúc",
+      "summary": "Ngọn núi thấp mang dáng voi, đứng bên thung lũng Ba Chúc với những ngôi chùa của đạo Tứ Ân Hiếu Nghĩa.",
+      "location": "Xã Ba Chúc, tỉnh An Giang, gần kênh Vĩnh Tế và biên giới Campuchia.",
+      "terrain": "Núi cao 145 m, chu vi 3.825 m, có nhiều hang đá nhỏ. Nhìn từ xa, sống núi giống lưng một con voi.",
+      "history": "Theo Địa chí An Giang, Ngô Lợi đưa tín đồ đến đây lập làng năm 1876. Tháng 4 năm 1978, quân Pol Pot tràn vào Ba Chúc và sát hại 3.157 người dân, nhiều người đang trú trong các hang của núi. Nhà mồ Ba Chúc là nơi tưởng niệm họ.",
+      "legend": "Tên núi đến từ dáng voi. Nhà văn Sơn Nam ghi lại một câu ca dao cũ về cảnh trước miễu sau chùa ở Ba Chúc, nơi người mua bán quê mùa đụng vai nhau.",
+      "elevationNote": "145 m theo Wikipedia và OpenStreetMap.",
+      "visit": "Chùa Tam Bửu, chùa Phi Lai và nhà mồ nằm gần nhau dưới chân núi. Đây là nơi tưởng niệm, xin giữ yên lặng.",
+      "h1": "Chùa Tam Bửu", "h2": "Chùa Phi Lai", "h3": "Nhà mồ Ba Chúc"
+    },
+    "ket": {
+      "name": "Núi Két", "epithet": "Tảng đá hình đầu chim", "commune": "Phường Thới Sơn",
+      "summary": "Gần đỉnh, một khối đá khổng lồ nhô ra như đầu chim két. Người hành hương gọi núi là Ông Két.",
+      "location": "Phường Thới Sơn, tỉnh An Giang, phía đông khu Nhà Bàng cũ.",
+      "terrain": "Núi có khối tròn, mỗi chiều hơn 1,1 km. Đường bậc thang dài khoảng 600 m dẫn lên đỉnh, có lan can an toàn.",
+      "history": "Năm 1851, Đoàn Minh Huyên và các đệ tử đến chân núi khai hoang, lập hai làng Hưng Thới và Xuân Sơn, về sau thành Thới Sơn. Đình Thới Sơn và chùa Thới Sơn gắn với thời mở đất ấy.",
+      "legend": "Trên đường lên núi có Sân Tiên, Giếng Tiên và nhiều điện thờ gắn với chuyện dân gian. Tương truyền cụ Cử Đa từng tu trong một hang đá ở đây.",
+      "elevationNote": "266 m theo OpenStreetMap, gần với dữ liệu radar. Wikipedia tiếng Việt ghi 225 m.",
+      "visit": "Leo bậc thang từ sáng sớm sẽ mát hơn. Dưới chân núi có đình và chùa Thới Sơn, chùa Phước Điền.",
+      "h1": "Mỏ Ông Két", "h2": "Đình Thới Sơn", "h3": "Chùa Phước Điền"
+    },
+    "nuoc": {
+      "name": "Núi Nước", "epithet": "Đảo nhỏ của mùa lũ", "commune": "Xã Ba Chúc",
+      "summary": "Ngọn núi nhỏ nhất Thất Sơn. Trước khi có đê bao, mùa nước nổi biến nó thành một hòn đảo.",
+      "location": "Xã Ba Chúc, tỉnh An Giang, giữa đồng ruộng, cách núi Tượng khoảng 600 m.",
+      "terrain": "Núi cao 54 m, chu vi 1.070 m, như một hòn non bộ lớn với ít cây cổ thụ và vài hang nhỏ.",
+      "history": "Chùa Linh Bửu dưới chân núi do Ngô Lợi cho xây năm 1884, năm Giáp Thân.",
+      "legend": "Tương truyền trên đỉnh từng có một trụ đá khắc chữ Hán do ai đó chôn để trấn long mạch. Ngô Lợi đã cho đào lên và phá hủy.",
+      "elevationNote": "54 m theo Wikipedia. Núi quá nhỏ để dữ liệu radar 30 m thể hiện đúng.",
+      "visit": "Dễ ghép cùng núi Tượng và các chùa Ba Chúc trong một buổi.",
+      "h1": "Chùa Linh Bửu", "h2": "Đồng ruộng mùa nước", "h3": "Lối sang núi Tượng"
+    }
+  },
+  "photos": {
+    "ket-rock": "Mỏ Ông Két trên núi Két", "maitreya": "Tượng Phật Di Lặc trên núi Cấm", "van-linh": "Chùa Vạn Linh trên núi Cấm", "van-linh-tower": "Tháp chùa Vạn Linh", "phat-lon": "Sân sau chùa Phật Lớn",
+    "ta-pa-lake": "Hồ đá Tà Pạ, Tri Tôn", "ta-pa-view": "Nhìn từ đồi Tà Pạ", "palms-sunset": "Hàng thốt nốt sau chùa Sđach Toth", "ox-race": "Hội đua bò Bảy Núi", "xa-ton": "Chánh điện chùa Xà Tón", "xa-ton-stupas": "Tháp cốt ở chùa Xà Tón", "xa-ton-pond": "Hồ sen trước chùa Xà Tón",
+    "buddhas": "Tượng Phật trong chánh điện chùa Xà Tón", "tam-buu": "Chùa Tam Bửu, Ba Chúc", "phi-lai": "Chùa Phi Lai, Ba Chúc", "ta-miet": "Chùa Tà Miệt, Lương Phi", "poles": "Chùa Poles, Cô Tô", "palm-fruit": "Bổ trái thốt nốt", "palm-fields": "Ruộng lúa và thốt nốt vùng biên",
+    "tra-su": "Rừng tràm Trà Sư nhìn từ trên cao", "flood-canal": "Kênh giữa rừng tràm mùa nước", "flood-storm": "Xuồng dưới trời giông", "paddy-stream": "Con mương qua đồng lúa", "flood-dusk": "Đồng nước lúc chiều tà", "buffalo": "Đàn trâu về cuối ngày", "dusk-field": "Hoàng hôn trên đồng",
+    "flood-trees": "Bóng cây trên đồng nước", "flood-gold": "Nắng cuối ngày mùa nước nổi", "flood-mountain": "Núi xa sau đồng nước", "nam-can": "Chùa Năm Căn Cổ Tự dưới chân núi Trà Sư", "tuc-dup": "Cảnh phục dựng trong hang Tức Dụp"
+  }
+}

@@ -1,0 +1,136 @@
+/** Behaviour checks against a running production build: node scripts/check-site.mjs [base] */
+import { chromium } from "playwright-core";
+
+const base = process.argv[2] ?? "http://localhost:3000";
+const locales = ["vi", "en", "zh", "ja", "ko", "es", "fr", "de", "pt", "th"];
+const slugs = ["cam", "dai-nam-gieng", "co-to", "dai", "tuong", "ket", "nuoc"];
+let failed = 0;
+const ok = (name, pass, note = "") => { if (!pass) failed++; console.log(`${pass ? "pass" : "FAIL"}  ${name}${note !== "" ? `  (${note})` : ""}`); };
+const gpu = ["--use-angle=d3d11", "--enable-gpu", "--ignore-gpu-blocklist"];
+const browser = await chromium.launch({ channel: "msedge", headless: true, args: gpu });
+const open = async (path, opt = {}, init) => {
+  const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, ...opt });
+  const page = await ctx.newPage();
+  page.errors = [];
+  page.on("console", (m) => m.type() === "error" && page.errors.push(m.text().slice(0, 200)));
+  page.on("pageerror", (e) => page.errors.push(e.message.slice(0, 200)));
+  if (init) await page.addInitScript(init);
+  await page.goto(base + path, { waitUntil: "load" });
+  return page;
+};
+const ready = (p) => p.waitForSelector("[data-stage=ready]", { state: "attached", timeout: 30000 });
+const to = (p, id, f = 0.2) => p.evaluate(([i, k]) => scrollTo(0, document.getElementById(i).getBoundingClientRect().top + scrollY + k * innerHeight), [id, f]);
+const marker = (p, i = 0) => p.evaluate((n) => document.querySelectorAll(".will-change-transform")[n].style.transform, i);
+const run = async (name, fn) => { try { await fn(); } catch (e) { ok(name, false, e.message.split("\n")[0]); } };
+
+const scene = async () => {
+  const p = await open("/vi?quality=medium");
+  await ready(p);
+  await p.locator("#home button").first().click();
+  await p.waitForTimeout(4200);
+  ok("start button flies to the mountains", await p.evaluate(() => Math.abs(document.getElementById("explore").getBoundingClientRect().top) < 40));
+  await p.locator("#explore li button").nth(3).click();
+  await p.waitForTimeout(900);
+  ok("choosing a mountain opens its facts", await p.locator("#explore a[href$='/mountains/dai']:visible").isVisible());
+  await p.getByRole("button", { name: "Về toàn cảnh" }).click();
+  await p.waitForTimeout(3500);
+  const pin = (await marker(p, 0)).match(/-?[\d.]+/g).map(Number);
+  await p.mouse.move(pin[1], pin[2] + 34);
+  await p.waitForTimeout(300);
+  await p.mouse.click(pin[1], pin[2] + 34);
+  await p.waitForTimeout(900);
+  ok("clicking the 3D mountain selects it", await p.locator("#explore a[href$='/mountains/cam']:visible").isVisible());
+  await to(p, "map");
+  await p.waitForTimeout(4600);
+  const a = await marker(p);
+  await p.getByRole("button", { name: "Phóng to" }).click();
+  await p.waitForTimeout(700);
+  const b = await marker(p);
+  ok("map zoom", a !== b);
+  await p.mouse.move(700, 480); await p.mouse.down(); await p.mouse.move(860, 500, { steps: 8 }); await p.mouse.up();
+  await p.waitForTimeout(500);
+  ok("map rotates by dragging", b !== (await marker(p)));
+  await p.locator("#map button[aria-label]").last().click();
+  await p.waitForTimeout(3800);
+  const n = (s) => s.match(/-?[\d.]+/g).map(Number);
+  const [x, y] = [n(a), n(await marker(p))];
+  ok("map reset returns to the start", Math.hypot(x[1] - y[1], x[2] - y[2]) < 8, Math.hypot(x[1] - y[1], x[2] - y[2]).toFixed(1));
+  await p.getByRole("button", { name: "Khám phá toàn bộ hành trình" }).click();
+  await p.waitForTimeout(6600);
+  ok("tour moves on by itself", (await p.locator("#map li button[aria-pressed=true]").innerText()) === "Núi Dài Năm Giếng");
+  ok("no console errors on the stage", p.errors.length === 0, p.errors[0]);
+  await p.context().close();
+};
+const page2 = async () => {
+  const p = await open("/vi");
+  await p.waitForSelector("html.own-scrollbar", { state: "attached" });
+  await p.mouse.move(1432, 24); await p.mouse.down(); await p.mouse.move(1432, 460, { steps: 6 }); await p.mouse.up();
+  await p.waitForTimeout(300);
+  const at = await p.evaluate(() => scrollY / (document.documentElement.scrollHeight - innerHeight));
+  ok("scrollbar can be dragged", at > 0.4 && at < 0.6, at.toFixed(2));
+  await to(p, "gallery", 0.5);
+  await p.locator("#gallery li button.group").first().click();
+  const count = () => p.locator("dialog [aria-live]").innerText();
+  const c1 = await count();
+  await p.keyboard.press("ArrowRight");
+  await p.waitForTimeout(300);
+  ok("lightbox arrow keys", c1 !== (await count()), `${c1} > ${await count()}`);
+  await p.keyboard.press("Escape");
+  ok("lightbox closes with Escape", (await p.locator("dialog").count()) === 0);
+  await p.goto(base + "/vi/mountains/ket");
+  await p.locator("header button[aria-controls=languages]").click();
+  await p.locator("#languages a[lang=ja]").click();
+  await p.waitForURL("**/ja/mountains/ket");
+  ok("language switch keeps the page", (await p.evaluate(() => document.documentElement.lang)) === "ja");
+  await p.goto(base + "/");
+  ok("language is remembered", p.url().endsWith("/ja"), p.url());
+  await p.locator("header button:not([aria-controls])").first().click();
+  await p.waitForTimeout(1200);
+  const theme = () => p.evaluate(() => document.documentElement.dataset.theme);
+  const t1 = await theme();
+  await p.reload();
+  ok("theme toggles and is remembered", t1 === "light" && (await theme()) === "light", t1);
+  await p.goto(base + "/vi/mountains/cam");
+  await p.locator("main a[href*='#explore']").first().click();
+  await p.waitForURL(/vi\/?#explore/);
+  await p.waitForTimeout(1500);
+  ok("back link lands on the mountains", await p.evaluate(() => Math.abs(document.getElementById("explore").getBoundingClientRect().top) < 200));
+  await p.context().close();
+};
+const fallback = async () => {
+  const p = await open("/vi", {}, () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, ...r) { return /webgl/.test(t) ? null : g.call(this, t, ...r); }; });
+  await p.waitForSelector("[data-stage=unsupported]", { state: "attached", timeout: 8000 });
+  ok("without WebGL the still and the heading stay", (await p.locator("h1").evaluate((e) => getComputedStyle(e).opacity)) === "1" && (await p.locator("canvas").count()) === 0);
+  await p.context().close();
+  const r = await open("/vi?quality=low", { reducedMotion: "reduce" });
+  await ready(r);
+  await to(r, "journey", 4);
+  await r.waitForTimeout(1200);
+  ok("reduced motion: journey still works", (await r.locator("#journey h3").innerText()) !== "Núi Két" && r.errors.length === 0, r.errors[0]);
+  await r.context().close();
+};
+const layout = async (width) => {
+  const p = await open("/vi", { viewport: { width, height: 900 }, isMobile: width < 700, hasTouch: width < 700 }, () => { const g = HTMLCanvasElement.prototype.getContext; HTMLCanvasElement.prototype.getContext = function (t, ...r) { return /webgl/.test(t) ? null : g.call(this, t, ...r); }; });
+  const bad = [];
+  for (const l of locales) for (const path of ["", "/mountains/dai-nam-gieng", "/credits"]) {
+    await p.goto(`${base}/${l}${path}`, { waitUntil: "domcontentloaded" });
+    await p.waitForTimeout(120);
+    const over = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    const h1 = await p.locator("h1").count();
+    if (over > 1 || h1 !== 1) bad.push(`${l}${path}: overflow ${over}, h1 ${h1}`);
+  }
+  ok(`no sideways scroll at ${width}px, 10 languages`, bad.length === 0, bad.join("; "));
+  await p.context().close();
+};
+const http = async () => {
+  const urls = locales.flatMap((l) => [`/${l}`, `/${l}/credits`, ...slugs.map((s) => `/${l}/mountains/${s}`)]);
+  const codes = await Promise.all(urls.map(async (u) => [u, (await fetch(base + u)).status]));
+  ok(`${urls.length} pages answer 200`, codes.every((c) => c[1] === 200), codes.filter((c) => c[1] !== 200).join(" "));
+  for (const u of ["/vi/nope", "/vi/mountains/nope"]) { const r = await fetch(base + u); ok(`${u} is a 404`, r.status === 404, r.status); }
+  for (const u of ["/sitemap.xml", "/robots.txt", "/stage/og.jpg"]) ok(u, (await fetch(base + u)).status === 200);
+};
+const only = process.argv[3];
+await Promise.all(Object.entries({ scene, page2, fallback, http, w390: () => layout(390), w820: () => layout(820), w1440: () => layout(1440) }).filter(([k]) => !only || k === only).map(([k, f]) => run(k, f)));
+await browser.close();
+console.log(failed ? `${failed} failed` : "all passed");
+process.exit(failed ? 1 : 0);

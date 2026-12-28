@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@custom-variant fine (@media (hover: hover) and (pointer: fine));
+
+/* Jade marks what is on record, amber marks what is told by word of mouth. */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #081613;
+  --forest: #083a30;
+  --surface: #112a23;
+  --raised: #1a3a32;
+  --ink: #f5f7f2;
+  --ink-soft: #d3e0d8;
+  --muted: #9fb8ac;
+  --line: rgb(145 169 157 / 0.22);
+  --jade: #3ecf8e;
+  --emerald: #00bfa6;
+  --on-jade: #04130e;
+  --amber: #f2c06a;
+  --sun: #ffc56b;
+  --scrim: 6 26 22;
+  --veil: 0.6;
+  --lift: 0 24px 60px -24px rgb(0 0 0 / 0.7);
+  --contour: rgb(62 207 142 / 0.55);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --ground: #edf2ec;
+  --forest: #d5e3d8;
+  --surface: #f9fbf7;
+  --raised: #ffffff;
+  --ink: #0b231c;
+  --ink-soft: #2c463c;
+  --muted: #536b60;
+  --line: rgb(11 35 28 / 0.16);
+  --jade: #0b7f58;
+  --emerald: #067a6c;
+  --on-jade: #ffffff;
+  --amber: #8f5a0c;
+  --sun: #e39a2d;
+  --scrim: 237 242 236;
+  --veil: 0.78;
+  --lift: 0 30px 60px -34px rgb(16 60 45 / 0.45);
+  --contour: rgb(11 127 88 / 0.5);
+}
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-forest: var(--forest);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-jade: var(--jade);
+  --color-emerald: var(--emerald);
+  --color-on-jade: var(--on-jade);
+  --color-amber: var(--amber);
+
+  --font-sans: var(--font-be-vietnam), var(--script-sans, "Noto Sans"), system-ui, sans-serif;
+
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.55;
+  --text-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --text-body--line-height: 1.7;
+  --text-lead: clamp(1.15rem, 1.05rem + 0.5vw, 1.5rem);
+  --text-lead--line-height: 1.55;
+  --text-title: clamp(1.5rem, 1.25rem + 1.05vw, 2.2rem);
+  --text-title--line-height: 1.22;
+  --text-section: clamp(2.2rem, 1.5rem + 3.2vw, 4.75rem);
+  --text-section--line-height: 1.12;
+  --text-colossal: clamp(4rem, 1.2rem + 12.4vw, 14.5rem);
+  --text-colossal--line-height: 1.05;
+
+  --ease-land: cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+:lang(zh-Hans) { --script-sans: "Noto Sans SC"; }
+:lang(ja) { --script-sans: "Noto Sans JP"; }
+:lang(ko) { --script-sans: "Noto Sans KR"; }
+:lang(th) { --script-sans: "Noto Sans Thai"; }
+
+@layer base {
+  html { background: var(--ground); -webkit-text-size-adjust: 100%; }
+  html.own-scrollbar { scrollbar-width: none; }
+  html.own-scrollbar::-webkit-scrollbar { display: none; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  body {
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    font-weight: 400;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  button, [role="button"], a { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 2px solid var(--jade); outline-offset: 4px; border-radius: 2px; }
+  ::selection { background: var(--jade); color: var(--on-jade); }
+}
+
+@layer components {
+  /* One family, Be Vietnam Pro. Headings differ from text by weight and tracking. */
+  .display { font-weight: 600; letter-spacing: -0.03em; }
+  .display-wide { font-weight: 600; letter-spacing: -0.02em; }
+  .display-tight { font-weight: 600; letter-spacing: -0.045em; }
+  :lang(th) :is(.display, .display-wide, .display-tight), :lang(ko) :is(.display, .display-wide, .display-tight) { letter-spacing: 0; line-height: 1.4; }
+  .gutter { padding-inline: clamp(1.25rem, 4.2vw, 5rem); }
+  .measure { max-width: 62ch; }
+  .tnum { font-variant-numeric: tabular-nums lining-nums; }
+  /* Text on the live scene always gets a soft veil, never a box. */
+  /* No veil ever ends in an edge: each fades out on every side, and --stage-fade clears it while its section scrolls away. */
+  .veil-left, .veil-right { opacity: var(--stage-fade, 1); mask-image: linear-gradient(180deg, transparent, #000 24%, #000 76%, transparent); }
+  .veil-left { background: linear-gradient(90deg, rgb(var(--scrim) / var(--veil)), rgb(var(--scrim) / 0.32) 55%, transparent); }
+  .veil-right { background: linear-gradient(270deg, rgb(var(--scrim) / var(--veil)), rgb(var(--scrim) / 0.32) 55%, transparent); }
+  .veil-bottom { opacity: var(--stage-fade, 1); background: linear-gradient(0deg, transparent, rgb(var(--scrim) / 0.42) 14%, rgb(var(--scrim) / 0.6) 32%, rgb(var(--scrim) / 0.34) 62%, transparent); }
+  .veil-top { opacity: var(--stage-fade, 1); background: linear-gradient(180deg, transparent, rgb(var(--scrim) / 0.55) 30%, rgb(var(--scrim) / 0.3) 62%, transparent); }
+  .link-line { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.5s var(--ease-land); }
+  .link-line:hover, .link-line[aria-current="true"] { background-size: 100% 1px; }
+  .reveal-line { overflow: clip; overflow-clip-margin: 0.35em; }
+}
+
+/* Theme change: the new light spreads out from the button. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { z-index: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* A still of the opening frame stands in until the live scene is ready, and stays if WebGL is missing. */
+.stage-poster { background: var(--ground) center / cover no-repeat; }
+[data-theme="dark"] .stage-poster { background-image: url("/stage/hero-dark.webp"); }
+[data-theme="light"] .stage-poster { background-image: url("/stage/hero-light.webp"); }
+.loading-bar { animation: loading 1.4s var(--ease-land) infinite; }
+@keyframes loading { from { transform: translateX(-100%); } to { transform: translateX(200%); } }
+.drop { animation: drop 2.4s var(--ease-land) infinite; }
+@keyframes drop { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(200%); } }

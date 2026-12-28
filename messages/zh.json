@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "七山: The Sacred Seven",
+    "description": "在以真实高程数据构建的三维地形上，走近越南安江的七座山，了解有据可查的历史、传说与值得一去的地方。",
+    "tagline": "七座山，一片传奇之地。"
+  },
+  "nav": {
+    "home": "首页", "explore": "探索", "map": "地图", "culture": "文化", "gallery": "图库", "about": "关于",
+    "menu": "打开菜单", "close": "关闭", "skip": "跳至主要内容", "language": "语言", "toLight": "切换到浅色模式", "toDark": "切换到深色模式"
+  },
+  "common": {
+    "metres": "{value} 米", "km": "{value} 公里", "viewDetail": "查看详情", "overview": "返回全景", "previous": "上一个", "next": "下一个",
+    "recorded": "史料所载", "oral": "民间口传", "photoBy": "摄影：{author}，{license}", "sources": "来源", "loading": "正在构建地形",
+    "noWebgl": "此浏览器不支持 WebGL，三维场景已改以等高线图呈现。"
+  },
+  "hero": {
+    "title": "七山", "subtitle": "The Sacred Seven", "line1": "触摸传说。", "line2": "探寻安江七山无尽的美。",
+    "start": "开始旅程", "openMap": "探索三维地图", "scroll": "向下滚动，走进群山"
+  },
+  "mountains": {
+    "title": "七座山", "intro": "平原静如水面，七座山各自拔地而起。选一个名字，飞向那里。",
+    "hint": "点击一座山", "elevation": "海拔", "commune": "所在地"
+  },
+  "map": {
+    "title": "七山地图", "intro": "各山均按真实坐标定位。为便于观察，高度放大了 {factor} 倍。",
+    "tour": "走完整段旅程", "stopTour": "停止旅程", "zoomIn": "放大", "zoomOut": "缩小", "reset": "重置视角",
+    "controls": "拖动旋转，按住 Shift 平移，按住 Ctrl 并滚动缩放", "controlsTouch": "双指旋转和缩放",
+    "disclaimer": "光线以直线连接各座山顶，并非实际道路。", "north": "北", "pick": "选择山峰"
+  },
+  "journey": {
+    "title": "穿越七山之旅", "intro": "从北边的鹦鹉嘴石南下古苏山，再绕回 Ba Chúc 山谷。",
+    "stage": "第 {n} 程，共 7 程", "toNext": "距{name}直线 {km} 公里", "end": "旅程终点", "explore": "探索{name}", "places": "值得一去", "progress": "旅程进度"
+  },
+  "culture": {
+    "title": "文化与传说",
+    "intro": "越族人、高棉人和隐居的修行者，都在这片山间留下了痕迹。史书记载的，与人们口耳相传的，我们分开讲述。",
+    "khmer": { "title": "山脚下的高棉村落", "body": "知尊的 Xà Tón 寺是安江最古老的高棉佛寺，所藏贝叶经之多居越南之首。现存正殿于1896年动工，殿内立着四排木荚豆木柱，蛇神那伽横卧在屋脊之上。" },
+    "khmerOral": { "body": "相传这一带从前林木茂密，猴子一只攀着一只，在枝头荡来荡去。人们便以此景为寺命名：xvay 是猴子，ton 是攀附。" },
+    "faith": { "title": "修行者的山", "body": "1851年，人称“西安佛师”的段明暄带领宝山奇香信徒来到鹦鹉山脚下垦荒。1876年，吴利在象山周围建村，创立四恩孝义道。", "quote": "学佛往富安，修仙入七山。", "quoteBy": "民间俗语" },
+    "temples": { "title": "云上的寺院", "body": "1927年，僧人 Thích Thiện Quang 在 Thủy Liêm 湖畔用竹子和树叶搭起一座小庵，这便是后来海拔535米的万灵寺。对面是大佛寺和弥勒佛像，这尊像于2006年被认定为越南最大的弥勒佛像。" },
+    "history": { "title": "究竟是哪七座？", "body": "“七山”之名见于《大南一统志》，但书中所列的七座与今天不同。本站采用 Trần Thanh Phương 于1984年公布、并得到许多人认同的名单。整个地区有名字的山共37座。" },
+    "legends": { "title": "人们口中的故事", "body": "仙人们从禁山和长山搬来石头，彻夜堆叠，天亮时便成了古苏山。水山上曾有人埋下一根刻着汉字的石柱，用来镇住龙脉，后来吴利命人掘出毁掉。" },
+    "life": { "title": "糖棕与涨水季", "body": "知尊、静边的稻田边长着成排的糖棕，甘甜的汁液可以熬糖。农历七月到十月前后是涨水季，山脚四周的田野化作一片汪洋。" },
+    "festivals": { "title": "牛蹄下泥浆飞溅", "body": "七山赛牛会在高棉人的 Sene Dolta 节期间举行，时值农历八月末、九月初。一对对牛拉着耙，在120米长的水田赛道上飞奔。2016年，赛牛会列入越南国家级非物质文化遗产名录。" }
+  },
+  "discover": {
+    "title": "七山周边", "intro": "山间与山外的七处停留。", "where": "位置", "tip": "到访提示", "noPhoto": "地形图。暂无授权合适的照片。",
+    "ta-pa": { "name": "Tà Pạ 湖", "text": "Tà Pạ 山停止采石后形成的湖。湖水碧绿清澈，静静卧在石壁之间。", "tip": "湖边陡峭多石，请小心行走。" },
+    "tuc-dup": { "name": "Tức Dụp 丘", "text": "古苏山西坡的一片巨石堆，内部洞穴错综如迷宫，曾是抗战根据地。高棉语地名意为“终年流水”。", "tip": "宜在上午或15时以后前往，避开烈日。" },
+    "soai-so": { "name": "Soài So 湖", "text": "古苏山东坡的人工湖，面积约5公顷，1986年至1994年间开挖，用于灌溉和生活供水。", "tip": "可与 Tà Pạ 湖安排在同一个半天。" },
+    "van-linh": { "name": "万灵寺", "text": "寺院海拔535米，位于 Bồ Hong 峰下、Thủy Liêm 湖畔。九层观音塔俯瞰整片山区。", "tip": "可走公路或乘禁山缆车上山。" },
+    "phat-lon": { "name": "大佛寺", "text": "Thủy Liêm 湖畔的禅院，紧邻弥勒佛像。多数资料记载佛像高33.6米，越南《国际报》记为30米。", "tip": "进入正殿请衣着得体。" },
+    "xa-ton": { "name": "Xà Tón 寺", "text": "知尊中心的高棉佛寺，保存着一部部写在贝叶上的经书。", "tip": "高棉新年 Chol Chnam Thmay 约在公历4月13日至15日。" },
+    "tra-su": { "name": "Trà Sư 白千层林", "text": "面积845公顷的水上森林，栖息着70种鸟类，彩鹳便是其中之一。2003年设立景观保护区。", "tip": "可乘机动小艇和手划小船游览。" }
+  },
+  "gallery": {
+    "title": "图库", "intro": "七山及周边地区的实景照片，均采用自由许可。", "all": "全部", "mountain": "山", "dusk": "晨昏", "temple": "寺庙", "culture": "生活", "water": "涨水季", "above": "俯瞰",
+    "open": "打开照片：{caption}", "count": "{current} / {total}"
+  },
+  "final": {
+    "title1": "Seven Mountains.", "title2": "Countless Stories.", "line1": "七山不只是一片土地。", "line2": "在这里，自然、文化与传说融为一体。", "cta": "继续探索之旅"
+  },
+  "footer": {
+    "about": "“七山”是一个讲述安江七山故事的数字项目，并非旅游部门的官方网站。", "credits": "来源与许可", "data": "地形：Terrain Tiles。地图：© OpenStreetMap contributors。", "updated": "行政地名依据2025年起生效的第1654/NQ-UBTVQH15号决议。"
+  },
+  "detail": {
+    "back": "返回七座山", "hanViet": "汉越名", "english": "英文名", "location": "位置", "coordinates": "山顶坐标", "terrain": "地形", "history": "历史", "legend": "传说", "highlights": "看点", "visit": "到访须知", "contour": "依高程数据绘制的等高线", "next": "下一座山", "elevationSources": "各来源所记海拔不一"
+  },
+  "credits": {
+    "title": "来源与许可", "intro": "本站所有数据均可追溯到公开来源。来源说法不一时，我们两者并录。",
+    "dataTitle": "数据与资料", "photosTitle": "照片", "photosNote": "照片来自 Wikimedia Commons，已缩小尺寸以便网页显示。", "modelTitle": "关于三维模型",
+    "modelNote": "地形由分辨率约30米的雷达数据构建，高度放大2.2倍。水山太小，这一分辨率无法呈现，因此按已公布的54米高度和1070米周长重建。树木、云雾和光线均为示意。"
+  },
+  "notFound": { "title": "地图上没有这条路", "body": "您要找的页面不存在，或地址已变更。", "cta": "返回首页" },
+  "m": {
+    "cam": {
+      "name": "禁山", "epithet": "平原的屋脊", "commune": "禁山社",
+      "summary": "湄公河三角洲的最高峰。近山顶处有湖、有寺，还有一群终年住在云雾里的人。",
+      "location": "安江省禁山社。公路距朱笃坊约37公里，距龙川坊约90公里。",
+      "terrain": "山体陡峭，周长28.6公里，有五座主要山头，当地人称为 vồ。最高的是 Bồ Hong，其次为 Đầu、Bà、Thiên Tuế 和 Ông Bướm。",
+      "history": "“禁山”之名见于《大南一统志》。更早时，郑怀德的《嘉定城通志》称此山为 Đoài Tốn。1927年，僧人 Thích Thiện Quang 搭建竹叶小庵，即万灵寺的前身。",
+      "legend": "“禁”字的由来说法不一。一说西安佛师禁止信徒在山上建屋，以守护这片圣地。另一说阮映曾藏身于此，近臣散布山中有猛兽的传言，让百姓不敢上山。",
+      "elevationNote": "Wikipedia 和 OpenStreetMap 记为705米。部分报道记为710米或716米。",
+      "visit": "有水泥路通往山上，缆车自2015年2月起运营。出发前请向景区确认运行时间和票价。",
+      "h1": "万灵寺", "h2": "弥勒佛像", "h3": "Thủy Liêm 湖"
+    },
+    "dai-nam-gieng": {
+      "name": "五井长山", "epithet": "山背上的五口“井”", "commune": "Thới Sơn 坊、静边坊、An Cư 社",
+      "summary": "又称小长山。山上有五处深陷如井的洼地，散布在果园之间。",
+      "location": "大部分属安江省 Thới Sơn 坊，西坡和东坡分属静边坊和 An Cư 社。",
+      "terrain": "山高265米，周长8751米，在七山中位列第四。浅色花岗岩裸露在芒果、柚子、榴莲和火龙果园之间。",
+      "history": "此山列于 Trần Thanh Phương 1984年公布的七山名单，更早的名单中没有它。关于此山自身的历史，我们尚未找到专门资料。",
+      "legend": "山名如实描绘了地貌：五处洼地，宛如五个井口。我们没有找到出处明确的传说，因此宁可在此留白，也不添枝加叶。",
+      "elevationNote": "Wikipedia 和 OpenStreetMap 记为265米。",
+      "visit": "山势险峻，服务设施很少。建议先向山脚居民问路，并与熟悉地形的人同行。",
+      "h1": "五处井状洼地", "h2": "果园", "h3": "远眺鹦鹉山"
+    },
+    "co-to": {
+      "name": "古苏山", "epithet": "田野间的凤凰", "commune": "知尊社、Ô Lâm 社、古苏社",
+      "summary": "七山中的第二高峰。层层巨石之下，洞穴密布如蜂巢。",
+      "location": "山顶属安江省知尊社。西坡连同 Tức Dụp 丘属 Ô Lâm 社。",
+      "terrain": "山长5.8公里，宽3.7公里。巨石层层相叠，形成石缝、洞穴和地下通道。",
+      "history": "Tức Dụp 丘的洞穴曾是抗战根据地，其中的会堂可容纳约150人。当时的报刊按倾泻于此的炸弹价值，称它为“两百万美元之丘”。",
+      "legend": "一说仙人们从禁山和长山搬来石头，彻夜堆叠，天亮时便成了山。另一说是仙女们掷石嬉戏而成。更平实的解释是：山形像一只倒扣的大碗，越南语称 tô。",
+      "elevationNote": "Wikipedia 和 OpenStreetMap 记为614米。",
+      "visit": "上山的路仍然难行。建议与有经验的人同行，并避开恶劣天气。",
+      "h1": "Tức Dụp 丘", "h2": "Soài So 湖", "h3": "Điện Chuông，敲石声如钟鸣"
+    },
+    "dai": {
+      "name": "长山", "epithet": "卧龙", "commune": "Ô Lâm 社、Ba Chúc 社、知尊社",
+      "summary": "七山中最长的一座，绵延约8公里，宛如一条卧龙。",
+      "location": "横跨安江省 Ô Lâm、Ba Chúc 和知尊三社。",
+      "terrain": "坡度超过25度，大多为坚硬岩石。林中仍有龙脑香、木荚豆、肉桂和油楠，山下是果园和坡地。",
+      "history": "1962年至1967年，Ô Tà Sóc 是安江省委的根据地。2001年12月28日，此地被列为国家级历史遗迹。",
+      "legend": "此山又名“卧龙”，得自山形。旧名 Ốc Nhẫm。关于这个名字，我们尚未找到出处更明确的传说。",
+      "elevationNote": "OpenStreetMap 记为554米，与雷达数据吻合。越南语 Wikipedia 记为580米。",
+      "visit": "主要去处是 Ô Tà Sóc 遗迹区，距知尊中心约11公里。",
+      "h1": "Ô Tà Sóc 根据地", "h2": "Ma Thiên Lãnh 丘", "h3": "Ô Tà Sóc 湖"
+    },
+    "tuong": {
+      "name": "象山", "epithet": "山谷旁的大象", "commune": "Ba Chúc 社",
+      "summary": "一座形如大象的矮山，守在 Ba Chúc 山谷旁，与四恩孝义道的寺院相伴。",
+      "location": "安江省 Ba Chúc 社，靠近永济运河和柬埔寨边境。",
+      "terrain": "山高145米，周长3825米，多小石洞。远远望去，山脊宛如象背。",
+      "history": "据《安江地志》记载，吴利于1876年带领信徒来此建村。1978年4月，波尔布特军队侵入 Ba Chúc，杀害当地民众3157人，其中许多人当时正在山洞中避难。Ba Chúc 遗骨祠是悼念他们的地方。",
+      "legend": "山名来自大象般的山形。作家 Sơn Nam 记录过一首旧歌谣，唱的是 Ba Chúc 前有小庙、后有佛寺，乡间买卖人摩肩接踵的景象。",
+      "elevationNote": "Wikipedia 和 OpenStreetMap 记为145米。",
+      "visit": "三宝寺、飞来寺和遗骨祠在山脚下彼此相邻。这里是悼念之地，请保持安静。",
+      "h1": "三宝寺", "h2": "飞来寺", "h3": "Ba Chúc 遗骨祠"
+    },
+    "ket": {
+      "name": "鹦鹉山", "epithet": "形如鸟首的巨石", "commune": "Thới Sơn 坊",
+      "summary": "近山顶处，一块巨石凌空探出，宛如鹦鹉的头。朝山的人尊称此山为 Ông Két，即“鹦鹉公”。",
+      "location": "安江省 Thới Sơn 坊，位于原 Nhà Bàng 一带以东。",
+      "terrain": "山体浑圆，长宽均超过1.1公里。一条约600米长的石阶通向山顶，沿途设有安全护栏。",
+      "history": "1851年，段明暄与弟子来到山脚垦荒，建立 Hưng Thới 和 Xuân Sơn 两村，后来合为 Thới Sơn。Thới Sơn 亭和 Thới Sơn 寺都与那段拓荒岁月相连。",
+      "legend": "上山途中有仙庭、仙井，以及多座与民间故事相关的殿祠。相传 Cử Đa 老先生曾在此处一个石洞中修行。",
+      "elevationNote": "OpenStreetMap 记为266米，与雷达数据相近。越南语 Wikipedia 记为225米。",
+      "visit": "清晨登阶更为凉爽。山脚下有 Thới Sơn 亭、Thới Sơn 寺和 Phước Điền 寺。",
+      "h1": "鹦鹉嘴石", "h2": "Thới Sơn 亭", "h3": "Phước Điền 寺"
+    },
+    "nuoc": {
+      "name": "水山", "epithet": "洪水季的小岛", "commune": "Ba Chúc 社",
+      "summary": "七山中最小的一座。修筑围堤之前，每到涨水季，它便成了一座岛。",
+      "location": "安江省 Ba Chúc 社，立于稻田之间，距象山约600米。",
+      "terrain": "山高54米，周长1070米，像一座放大的盆景假山，有几棵古树和几处小洞。",
+      "history": "山脚下的 Linh Bửu 寺由吴利于1884年（甲申年）下令兴建。",
+      "legend": "相传山顶曾有一根刻着汉字的石柱，不知何人所埋，用来镇住龙脉。吴利命人将它掘出毁掉。",
+      "elevationNote": "Wikipedia 记为54米。山体太小，30米分辨率的雷达数据无法准确呈现。",
+      "visit": "可与象山和 Ba Chúc 各寺安排在同一个半天。",
+      "h1": "Linh Bửu 寺", "h2": "涨水季的田野", "h3": "通往象山的小路"
+    }
+  },
+  "photos": {
+    "ket-rock": "鹦鹉山上的鹦鹉嘴石", "maitreya": "禁山上的弥勒佛像", "van-linh": "禁山上的万灵寺", "van-linh-tower": "万灵寺塔", "phat-lon": "大佛寺后院",
+    "ta-pa-lake": "知尊 Tà Pạ 采石湖", "ta-pa-view": "从 Tà Pạ 丘远眺", "palms-sunset": "Sđach Toth 寺后的成排糖棕", "ox-race": "七山赛牛会", "xa-ton": "Xà Tón 寺正殿", "xa-ton-stupas": "Xà Tón 寺的骨灰塔", "xa-ton-pond": "Xà Tón 寺前的莲池",
+    "buddhas": "Xà Tón 寺正殿内的佛像", "tam-buu": "Ba Chúc 三宝寺", "phi-lai": "Ba Chúc 飞来寺", "ta-miet": "Lương Phi 的 Tà Miệt 寺", "poles": "古苏的 Poles 寺", "palm-fruit": "剖开糖棕果", "palm-fields": "边境一带的稻田与糖棕",
+    "tra-su": "俯瞰 Trà Sư 白千层林", "flood-canal": "涨水季白千层林间的水道", "flood-storm": "雷雨云下的小船", "paddy-stream": "穿过稻田的水渠", "flood-dusk": "暮色中的水田", "buffalo": "日暮归来的水牛群", "dusk-field": "田野日落",
+    "flood-trees": "水田上的树影", "flood-gold": "涨水季的夕照", "flood-mountain": "水田尽头的远山", "nam-can": "Trà Sư 山脚下的 Năm Căn 古寺", "tuc-dup": "Tức Dụp 洞内的复原场景"
+  }
+}
